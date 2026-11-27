@@ -2,32 +2,39 @@
 title: "Teaching"
 ---
 
-```{=html}
-<style>
-  body {
-  background-image: url("/backgrounds/background_ag1.jpeg");
-  background-attachment: fixed;
-  background-size: cover;
-  background-repeat: no-repeat;
-}
-  
-.text-background {
-    background-color: rgba(256, 256, 256, 0.75); 
-    color: black; /* White text for contrast */
-    padding: 5px 10px; /* Padding around text */
-    display: inline-block; /* Ensures the background only takes up necessary space */
-}
-</style>
-```
+## Courses at Tilburg University (2026–2027)
 
-::: text-background
+:::: pub
+#### [Social Movements in Contemporary Societies](https://uvt.osiris-student.nl/#/onderwijscatalogus/extern/cursus/?collegejaar=huidig&taal=en&cursuscode=400944-M-6) (400944-M-6)
+
+::: pub-links
+[<i class="bi bi-mortarboard"></i> Master's course]{.pub-award} [<i class="bi bi-translate"></i> English]{.pub-award} [<i class="bi bi-box-arrow-up-right"></i> Course page](https://uvt.osiris-student.nl/#/onderwijscatalogus/extern/cursus/?collegejaar=huidig&taal=en&cursuscode=400944-M-6){.btn-pub}
+:::
+
+-   A thorough introduction to social movement research: how social movements emerge, how they organize and act, and how they interact with political and institutional contexts.
+-   Covers the main theoretical approaches (resource mobilization, new social movements, political opportunity structures, and the social-constructivist approach) and applies them to present-day cases such as the Arab Spring, #MeToo, Extinction Rebellion, the climate strikes, and Black Lives Matter, including the role of social media in mobilization.
+::::
+
+:::: pub
+#### [Sociological and Historical Perspectives on Identities](https://uvt.osiris-student.nl/#/onderwijscatalogus/extern/cursus/?collegejaar=huidig&taal=en&cursuscode=400151-B-6) (400151-B-6)
+
+::: pub-links
+[<i class="bi bi-mortarboard"></i> Upper-level Bachelor's course]{.pub-award} [<i class="bi bi-translate"></i> English]{.pub-award} [<i class="bi bi-box-arrow-up-right"></i> Course page](https://uvt.osiris-student.nl/#/onderwijscatalogus/extern/cursus/?collegejaar=huidig&taal=en&cursuscode=400151-B-6){.btn-pub}
+:::
+
+-   A sociological understanding of identity: how identities are socially and historically constructed, and how they are intertwined with power.
+-   Discusses general theories on identities, then zooms in on socioeconomic status, gender, ethnicity, and national identities, connecting them to current debates (polarization, "woke", DEI). Students also learn how to write a literature review.
+::::
+
+## Teaching materials
+
 Here you can find the teaching materials that I produced so far.
 
 -   A brief and smooth [Introduction to R](https://github.com/gaetanoscaduto/Laboratorio-R) course (in Italian).
 
 <!-- -->
 
--   In autumn 2023 I held two classes with students from the BA in Organization Sciences at the University of Milan-Bicocca.
+-   In autumn 2023, I held two classes with students from the BA in Organization Sciences at the University of Milan-Bicocca.
 
     -   A practical introduction to the statistical software R for the analysis of electoral data.
 
@@ -43,7 +50,6 @@ Here you can find the teaching materials that I produced so far.
 
         -   You can download the slides [here](teaching_materials/Polarizzazione.pdf).
 
-    -   In the other, I presented the students an introduction to linear regression.
+    -   In the other, I gave the students an introduction to linear regression.
 
         -   You can download the material I produced (a medium-length document presenting the general topic) [here](teaching_materials/Dispensa_regressione.pdf).
-:::

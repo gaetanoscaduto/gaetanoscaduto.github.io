@@ -1,0 +1,42 @@
+---
+pagetitle: "Benvenuti!"
+description: "Gaetano Scaduto, Assistant Professor di Sociologia alla Tilburg University. Sociologia politica, psicologia sociale e comunicazione politica."
+open-graph:
+  title: "Gaetano Scaduto"
+twitter-card:
+  title: "Gaetano Scaduto"
+toc: false
+format:
+  html:
+    page-layout: full
+---
+
+::: {.hero style="background-image: url(../backgrounds/background_ag1.jpeg);"}
+::: hero-inner
+<div class="hero-title">Benvenuti!</div>
+:::
+:::
+
+:::::: home-intro
+::: home-text
+Mi chiamo Gaetano Scaduto, ho <span class="age" data-birth="1999-02-25">27</span> anni, vengo da Agrigento, in Sicilia (guarda lo sfondo!), e attualmente vivo a Tilburg (Paesi Bassi).
+
+Sono Assistant Professor presso il Dipartimento di Sociologia della Tilburg School of Social and Behavioral Sciences, alla Tilburg University. Considero i miei interessi di ricerca ampi e interdisciplinari, dalla sociologia politica alla psicologia sociale e alla comunicazione. In passato ho lavorato su diversi temi, come [gli stereotipi politici](https://www.tandfonline.com/doi/abs/10.1080/13608746.2024.2411539), [la comunicazione online dei politici](https://journals.sagepub.com/doi/10.1177/19401612251339107?int.sj-full-text.similar-articles.9), [i comportamenti di protezione della privacy online](https://doi.org/10.1177/08944393251341201) e [gli opinionisti dei talk show politici in Italia](https://www.rivisteweb.it/doi/10.3270/115244).
+
+Prima di arrivare a Tilburg, sono stato ricercatore postdoc presso la Erasmus School of Social and Behavioral Sciences ([ESSB](https://www.eur.nl/essb)), all'interno dell'[Erasmus Institute on Culture and Stratification](https://www.eur.nl/en/essb/research/erasmus-institute-culture-and-stratification/researchers), all'Università Erasmus di Rotterdam. Ho conseguito il dottorato all'Università di Milano-Bicocca e sono stato Visiting Student per 18 mesi presso il [gruppo di ricerca M2P](https://www.uantwerpen.be/en/research-groups/m2p/) del dipartimento di Scienze Politiche dell'Università di Anversa.
+
+Su questo sito puoi trovare il mio CV, la mia bio, le mie pubblicazioni, i materiali didattici e un po' di materiale personale che ho deciso di condividere :)
+:::
+
+::: home-photo
+![](../images/portrait.jpeg){fig-alt="Gaetano Scaduto"}
+:::
+::::::
+
+::: home-cards
+<a class="home-card" href="publications.qmd"><span class="home-card-title">Leggi i miei lavori</span><span class="home-card-text">Sfoglia pubblicazioni, slide e preprint.</span></a>
+
+<a class="home-card" href="cv.qmd"><span class="home-card-title">Guarda il mio CV</span><span class="home-card-text">I miei CV più recenti, accademici e per l'industria.</span></a>
+
+<a class="home-card" href="contacts.qmd"><span class="home-card-title">Contatti</span><span class="home-card-text">Scrivimi!</span></a>
+:::

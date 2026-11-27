@@ -1,0 +1,64 @@
+---
+title: "Dingen die ik schreef"
+execute:
+  echo: false
+  freeze: false
+---
+
+```{r}
+#| include: false
+# The publication cards are generated from publications.bib (see _pubs.R).
+source("../_pubs.R")
+pubs <- read_bib("../publications.bib")
+```
+
+Hier vind je de lijst van de papers waaraan ik heb gewerkt, geordend per onderwerp in plaats van chronologisch. Als je meer informatie nodig hebt, neem dan gerust contact op; ik vertel je graag meer!
+
+Let op: deze lijst is misschien niet helemaal bijgewerkt. De meest actuele lijst van mijn publicaties staat altijd in [mijn cv](../academic_cv.pdf).
+
+Als je instelling toegang geeft tot de papers, download ze dan alsjeblieft via de websites die gelinkt zijn aan de namen van de auteurs. Dat helpt mijn statistieken.
+
+Als je geen toegang hebt, stuur me dan een e-mail (g.scaduto\@tilburguniversity.edu), en dan stuur ik je graag een kopie van het manuscript. Waar mogelijk geef ik in deze sectie ook zelf links om ongeformatteerde versies of preprints van mijn papers te downloaden.
+
+## Politicultural Linking
+
+Dit is het onderwerp van mijn proefschrift, dat ik schreef tijdens mijn promotietraject aan de Universiteit van Milaan-Bicocca (2022-2026). "Politicultural Linking" is een begrip dat ik heb geïntroduceerd om te verwijzen naar wat gewoonlijk "politieke stereotypen", "politieke inferenties uit apolitieke signalen", "politieke projecties" enzovoort wordt genoemd. Uit dit onderzoek zijn, naast een monografie, de volgende publicaties voortgekomen:
+
+```{r}
+#| output: asis
+pub_list("politicultural", lang = "nl")
+```
+
+## Politieke communicatie
+
+```{r}
+#| output: asis
+pub_list("polcomm", lang = "nl")
+```
+
+## Journalistiekstudies
+
+Binnenkort! Ik werk nog aan een paar drafts. Ik maak ze in een later stadium bekend!
+
+## Andere projecten
+
+```{r}
+#| output: asis
+pub_list("other", lang = "nl")
+```
+
+## Andere (niet-academische) dingen die ik schreef
+
+-   [Mijn masterscriptie](../publications/TESI_merged.pdf)! (in het Italiaans) "Un paese di musichette mentre fuori c'è la morte? Indagine sulla comunicazione dei politici italiani su Instagram durante la pandemia di Covid-19". Scriptiebegeleider: prof. Moreno Mancosu.
+
+-   [Mijn bachelorscriptie](../publications/Tesi_triennale.pdf)! (in het Italiaans) "Teoria della scelta sociale". Scriptiebegeleider: prof. Giacomo Como.
+
+-   Op de [persoonlijke blog](https://nienteditwee.blogspot.com/) \[in het Italiaans\] die ik een paar jaar geleden bijhield, vind je verschillende luchtige artikelen over politiek en andere dingen. Daaronder vind je...
+
+    -   Drie superlange artikelen over de regeringscrisis van Conte II [\[Deel 1\]](https://nienteditwee.blogspot.com/2021/01/capire-la-crisi-racconto-autoironico.html), [\[Deel 2\]](https://nienteditwee.blogspot.com/2021/02/lintermezzo-dal-conte-ter-mario-draghi.html), [\[Deel 3\]](https://nienteditwee.blogspot.com/2021/02/continuare-capire-la-crisi.html).
+
+    -   Een superduperlang artikel over [de presidentscampagne van Bernie Sanders in 2020](https://nienteditwee.blogspot.com/2019/12/).
+
+    -   Een superduperlooperlang artikel over [mijn nep-trollkandidatuur voor de schoolraad in 2016](https://nienteditwee.blogspot.com/2016/10/).
+
+-   In april 2024 gaf ik een ontspannende presentatie over "De laatste stelling van Fermat" op de stafvergadering van M2P (Universiteit Antwerpen). De slides, die het verhaal samenvatten, vind je [hier](https://github.com/gaetanoscaduto/other-stuff/blob/main/Fermat%E2%80%99s%20Last%20Problem%20(2).pdf).

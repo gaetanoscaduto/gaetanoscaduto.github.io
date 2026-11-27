@@ -1,0 +1,13 @@
+---
+title: "Contact"
+---
+
+Hier zijn mijn contactgegevens:
+
+::: contact-list
+-   <i class="bi bi-envelope"></i> Stuur me een e-mail op **g.scaduto\@tilburguniversity.edu**
+
+-   <i class="bi bi-linkedin"></i> [LinkedIn](https://www.linkedin.com/in/gaetano-scaduto-92b6981ba/).
+
+-   <i class="bi bi-github"></i> [GitHub](https://github.com/gaetanoscaduto).
+:::

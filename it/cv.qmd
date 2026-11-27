@@ -1,0 +1,21 @@
+---
+title: "CV"
+---
+
+Qui trovi le copie e le anteprime dei miei CV
+
+::: cv-downloads
+<a class="cv-download" href="../academic_cv.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-arrow-down"></i><span>Clicca qui per scaricare il mio CV accademico</span></a>
+
+<a class="cv-download" href="../industry_cv.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-arrow-down"></i><span>Clicca qui per scaricare il mio CV per l'industria (ultimo aggiornamento: primavera 2025)</span></a>
+
+<a class="cv-download" href="../europass_cv.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-arrow-down"></i><span>Clicca qui per scaricare il mio CV in formato Europass (ultimo aggiornamento: primavera 2025)</span></a>
+:::
+
+<strong>Anteprima: CV accademico</strong>
+
+::: cv-preview-wrap
+<iframe class="cv-frame" src="../academic_cv.pdf#view=FitH" title="Anteprima del CV accademico" loading="lazy">
+
+</iframe>
+:::

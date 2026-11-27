@@ -1,9 +1,24 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
+    - "!nl/"
+    - "!it/"
+  # After the English site is built, this script also builds the Dutch (nl/) and Italian (it/) versions.
+  post-render: _render_translations.R
+  resources:
+    - backgrounds/background_ag1.jpeg
 
 website:
   title: "Gaetano Scaduto"
+  # Link previews (LinkedIn, Slack, WhatsApp, X...) and search engines
+  site-url: https://gaetanoscaduto.github.io
+  description: "Gaetano Scaduto, Assistant Professor of Sociology at Tilburg University. Political sociology, social psychology, and political communication."
+  image: https://gaetanoscaduto.github.io/images/portrait.jpeg
+  favicon: favicon.svg
+  open-graph: true
+  twitter-card: true
   navbar:
     left:
       - href: index.qmd
@@ -13,26 +28,42 @@ website:
       - publications.qmd
       - teaching.qmd
       - In the media.qmd
-      #- beyond.qmd 
       - contacts.qmd
-    tools: 
+    right:
+      - text: "EN"
+        href: index.qmd
+      - text: "NL"
+        href: /nl/index.html
+      - text: "IT"
+        href: /it/index.html
+    tools:
       - icon: github
         href: https://github.com/gaetanoscaduto
       - icon: linkedin
         href: https://www.linkedin.com/in/gaetano-scaduto-92b6981ba/
-      - icon: scholar
-        href: https://scholar.google.com/citations?user=CjeVWvQAAAAJ&hl=it&oi=ao
- 
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=wwCghGwAAAAJ
+  page-footer:
+    left: "Gaetano Scaduto"
+    right:
+      - icon: envelope
+        href: mailto:g.scaduto@tilburguniversity.edu
+      - icon: github
+        href: https://github.com/gaetanoscaduto
+      - icon: linkedin
+        href: https://www.linkedin.com/in/gaetano-scaduto-92b6981ba/
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=wwCghGwAAAAJ
+
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, theme.scss]
+    lang: en
     css: styles.css
     toc: true
+    include-after-body: site-scripts.html
 
 editor: visual
 
 execute:
   freeze: auto
-
-
-

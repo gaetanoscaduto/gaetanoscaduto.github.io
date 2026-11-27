@@ -6,3 +6,8 @@
 /.quarto/
 
 **/*.quarto_ipynb
+
+/_site/
+
+# Local preview settings for Claude Code
+/.claude/launch.json

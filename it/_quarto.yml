@@ -1,0 +1,59 @@
+# Italian version of the website. It is rendered automatically when you render the
+# English site (see _render_translations.R) and published into docs/it/.
+project:
+  type: website
+  output-dir: ../docs/it
+
+website:
+  title: "Gaetano Scaduto"
+  # Link previews (LinkedIn, Slack, WhatsApp, X...) and search engines
+  site-url: https://gaetanoscaduto.github.io/it
+  description: "Gaetano Scaduto, Assistant Professor di Sociologia alla Tilburg University. Sociologia politica, psicologia sociale e comunicazione politica."
+  image: https://gaetanoscaduto.github.io/images/portrait.jpeg
+  favicon: ../favicon.svg
+  open-graph: true
+  twitter-card: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - research.qmd
+      - cv.qmd
+      - publications.qmd
+      - teaching.qmd
+      - In the media.qmd
+      - contacts.qmd
+    right:
+      - text: "EN"
+        href: ../index.html
+      - text: "NL"
+        href: ../nl/index.html
+      - text: "IT"
+        href: ../it/index.html
+    tools:
+      - icon: github
+        href: https://github.com/gaetanoscaduto
+      - icon: linkedin
+        href: https://www.linkedin.com/in/gaetano-scaduto-92b6981ba/
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=wwCghGwAAAAJ
+  page-footer:
+    left: "Gaetano Scaduto"
+    right:
+      - icon: envelope
+        href: mailto:g.scaduto@tilburguniversity.edu
+      - icon: github
+        href: https://github.com/gaetanoscaduto
+      - icon: linkedin
+        href: https://www.linkedin.com/in/gaetano-scaduto-92b6981ba/
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=wwCghGwAAAAJ
+
+format:
+  html:
+    theme: [cosmo, ../theme.scss]
+    lang: it
+    toc: true
+    include-after-body: ../site-scripts.html
+
+editor: visual

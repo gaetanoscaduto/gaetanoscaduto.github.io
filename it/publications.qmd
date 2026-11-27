@@ -1,0 +1,64 @@
+---
+title: "Cose che ho scritto"
+execute:
+  echo: false
+  freeze: false
+---
+
+```{r}
+#| include: false
+# The publication cards are generated from publications.bib (see _pubs.R).
+source("../_pubs.R")
+pubs <- read_bib("../publications.bib")
+```
+
+Qui trovi l'elenco degli articoli su cui ho lavorato, organizzati per argomento anziché in ordine cronologico. Se ti servono altre informazioni, scrivimi pure: sarò felice di raccontarti di più!
+
+Tieni presente che questo elenco potrebbe non essere aggiornato. L'elenco più aggiornato delle mie pubblicazioni è sempre disponibile nel [mio CV](../academic_cv.pdf).
+
+Se la tua istituzione ti dà accesso agli articoli, ti chiedo di scaricarli dai siti collegati ai nomi degli autori. Questo aiuta le mie statistiche.
+
+Se non hai accesso, scrivimi un'email (g.scaduto\@tilburguniversity.edu) e sarò felice di inviarti una copia del manoscritto. Quando possibile, in questa sezione fornisco anche link per scaricare in autonomia le versioni non impaginate o i preprint dei miei articoli.
+
+## Politicultural Linking
+
+Questo è il tema della mia tesi di dottorato, che ho scritto durante il dottorato all'Università di Milano-Bicocca (2022-2026). "Politicultural Linking" è un concetto che ho introdotto per indicare ciò che comunemente viene chiamato "stereotipi politici", "inferenze politiche da indizi apolitici", "proiezioni politiche" e così via. Da questo lavoro di ricerca, oltre a una monografia, sono nate le seguenti pubblicazioni:
+
+```{r}
+#| output: asis
+pub_list("politicultural", lang = "it")
+```
+
+## Comunicazione politica
+
+```{r}
+#| output: asis
+pub_list("polcomm", lang = "it")
+```
+
+## Studi sul giornalismo
+
+Prossimamente! Sto ancora lavorando ad alcune bozze. Le renderò pubbliche più avanti!
+
+## Altri progetti
+
+```{r}
+#| output: asis
+pub_list("other", lang = "it")
+```
+
+## Altre cose (non accademiche) che ho scritto
+
+-   [La mia tesi magistrale](../publications/TESI_merged.pdf)! (in italiano) "Un paese di musichette mentre fuori c'è la morte? Indagine sulla comunicazione dei politici italiani su Instagram durante la pandemia di Covid-19". Relatore: prof. Moreno Mancosu.
+
+-   [La mia tesi triennale](../publications/Tesi_triennale.pdf)! (in italiano) "Teoria della scelta sociale". Relatore: prof. Giacomo Como.
+
+-   Sul [blog personale](https://nienteditwee.blogspot.com/) \[in italiano\] che scrivevo un paio di anni fa trovi diversi articoli leggeri sulla politica e su altre cose. Tra questi troverai...
+
+    -   Tre articoli lunghissimi sulla crisi del governo Conte II [\[Parte 1\]](https://nienteditwee.blogspot.com/2021/01/capire-la-crisi-racconto-autoironico.html), [\[Parte 2\]](https://nienteditwee.blogspot.com/2021/02/lintermezzo-dal-conte-ter-mario-draghi.html), [\[Parte 3\]](https://nienteditwee.blogspot.com/2021/02/continuare-capire-la-crisi.html).
+
+    -   Un articolo lunghissimissimo sulla [campagna presidenziale di Bernie Sanders del 2020](https://nienteditwee.blogspot.com/2019/12/).
+
+    -   Un articolo lunghissimissimissimo sulla [mia finta candidatura da troll al consiglio d'istituto nel 2016](https://nienteditwee.blogspot.com/2016/10/).
+
+-   Ad aprile 2024 ho tenuto una presentazione ricreativa sull'"Ultimo teorema di Fermat" durante lo Staff Meeting di M2P (Università di Anversa). Le slide, che riassumono la storia, le trovi [qui](https://github.com/gaetanoscaduto/other-stuff/blob/main/Fermat%E2%80%99s%20Last%20Problem%20(2).pdf).

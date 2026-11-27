@@ -1,0 +1,21 @@
+---
+title: "CV"
+---
+
+Hier vind je de exemplaren en previews van mijn cv's
+
+::: cv-downloads
+<a class="cv-download" href="../academic_cv.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-arrow-down"></i><span>Klik hier om mijn academische cv te downloaden</span></a>
+
+<a class="cv-download" href="../industry_cv.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-arrow-down"></i><span>Klik hier om mijn cv voor het bedrijfsleven te downloaden (laatst bijgewerkt: voorjaar 2025)</span></a>
+
+<a class="cv-download" href="../europass_cv.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-arrow-down"></i><span>Klik hier om mijn cv in Europass-formaat te downloaden (laatst bijgewerkt: voorjaar 2025)</span></a>
+:::
+
+<strong>Preview: academisch cv</strong>
+
+::: cv-preview-wrap
+<iframe class="cv-frame" src="../academic_cv.pdf#view=FitH" title="Preview van het academische cv" loading="lazy">
+
+</iframe>
+:::

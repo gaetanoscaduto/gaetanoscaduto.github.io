@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -33,16 +36,17 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a0f9fd0d421825b736dc1bbcbcba2219.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6ade0c4ca769f6f73cae6191e83d9844.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,6 +77,16 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Things I wrote – Gaetano Scaduto">
+<meta property="og:description" content="Gaetano Scaduto, Assistant Professor of Sociology at Tilburg University. Political sociology, social psychology, and political communication.">
+<meta property="og:image" content="https://gaetanoscaduto.github.io/images/book-thinking-about-politics.jpg">
+<meta property="og:site_name" content="Gaetano Scaduto">
+<meta property="og:image:alt" content="Cover of Thinking About Politics: Political Stereotypes, Projections, and Their Social Consequences in Italy">
+<meta name="twitter:title" content="Things I wrote – Gaetano Scaduto">
+<meta name="twitter:description" content="Gaetano Scaduto, Assistant Professor of Sociology at Tilburg University. Political sociology, social psychology, and political communication.">
+<meta name="twitter:image" content="https://gaetanoscaduto.github.io/images/book-thinking-about-politics.jpg">
+<meta name="twitter:image:alt" content="Cover of Thinking About Politics: Political Stereotypes, Projections, and Their Social Consequences in Italy">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -121,11 +135,25 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Contacts</span></a>
   </li>  
 </ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">EN</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./nl/index.html"> 
+<span class="menu-text">NL</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./it/index.html"> 
+<span class="menu-text">IT</span></a>
+  </li>  
+</ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools tools-wide">
     <a href="https://github.com/gaetanoscaduto" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-github"></i></a>
     <a href="https://www.linkedin.com/in/gaetano-scaduto-92b6981ba/" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-linkedin"></i></a>
-    <a href="https://scholar.google.com/citations?user=CjeVWvQAAAAJ&amp;hl=it&amp;oi=ao" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-scholar"></i></a>
+    <a href="https://scholar.google.com/citations?user=wwCghGwAAAAJ" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-mortarboard"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -134,8 +162,18 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#politicultural-linking" id="toc-politicultural-linking" class="nav-link active" data-scroll-target="#politicultural-linking">Politicultural Linking</a></li>
+  <li><a href="#political-communication" id="toc-political-communication" class="nav-link" data-scroll-target="#political-communication">Political Communication</a></li>
+  <li><a href="#journalism-studies" id="toc-journalism-studies" class="nav-link" data-scroll-target="#journalism-studies">Journalism studies</a></li>
+  <li><a href="#other-projects" id="toc-other-projects" class="nav-link" data-scroll-target="#other-projects">Other projects</a></li>
+  <li><a href="#other-non-academic-things-i-wrote" id="toc-other-non-academic-things-i-wrote" class="nav-link" data-scroll-target="#other-non-academic-things-i-wrote">Other (non-academic) things I wrote</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -159,106 +197,136 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<style>
-  body {
-  background-image: url("./backgrounds/background_ag1.jpeg");
-  background-attachment: fixed;
-  background-size: cover;
-  background-repeat: no-repeat;
-}
-  
-.text-background {
-    background-color: rgba(256, 256, 256, 0.8); 
-    color: black; /* White text for contrast */
-    padding: 5px 10px; /* Padding around text */
-    display: inline-block; /* Ensures the background only takes up necessary space */
-}
-</style>
-<div class="text-background">
 <p>Here you can find the list of the papers I worked on, organized by topic rather than chronological order. If you need further info, just reach out and I’ll be happy to share more!</p>
-<p>Notice that this might not be an updated list. The most updated list of my publications on is always available in <a href="https://gaetanoscaduto.quarto.pub/home/academic_cv.pdf">my CV</a>.</p>
+<p>Notice that this might not be an updated list. The most up-to-date list of my publications is always available in <a href="academic_cv.pdf">my CV</a>.</p>
 <p>If your institution provides access to the papers, please download them from the websites linked to the authors’ names. This helps with my stats.</p>
-<p>If you do not have access, please reach out via email (scaduto@essb.eur.nl), and I will be happy to provide you with a copy of the manuscript. If possible, I also provide links to download unformatted or preprint versions of my papers independently in this section.</p>
+<p>If you do not have access, please reach out via email (g.scaduto@tilburguniversity.edu), and I will be happy to provide you with a copy of the manuscript. If possible, I also provide links to download unformatted or preprint versions of my papers independently in this section.</p>
 <section id="politicultural-linking" class="level2">
 <h2 class="anchored" data-anchor-id="politicultural-linking">Politicultural Linking</h2>
-<p>This is the topic of my PhD dissertation, which I wrote during my PhD at the University of Milan Bicocca (2022-2025). “Politicultural Linking” is a concept I introduced to indicate what is commonly referred to as “Political Stereotypes”, “Political inferences from apolitical cues”, “Political projections”, and so on. Out of this research effort, in addition to a monograph, the following publications arose:</p>
-<section id="scaduto-g.-2025.-politicultural-linking-inferences-between-political-and-apolitical-traits.-public-opinion-quarterly-893." class="level4">
-<h4 class="anchored" data-anchor-id="scaduto-g.-2025.-politicultural-linking-inferences-between-political-and-apolitical-traits.-public-opinion-quarterly-893."><a href="https://doi.org/10.1093/poq/nfaf047">Scaduto, G. (2025)</a>. Politicultural Linking: Inferences between Political and Apolitical Traits. Public Opinion Quarterly, 89(3).</h4>
+<p>This is the topic of my PhD dissertation, which I wrote during my PhD at the University of Milan Bicocca (2022-2026). “Politicultural Linking” is a concept I introduced to indicate what is commonly referred to as “Political Stereotypes”, “Political inferences from apolitical cues”, “Political projections”, and so on. Out of this research effort, in addition to a monograph, the following publications arose:</p>
+<div class="pub has-cover">
+<p><a href="https://link.springer.com/book/9783032451958"><img src="images/book-thinking-about-politics.jpg" class="pub-cover img-fluid" alt="Cover of Thinking About Politics: Political Stereotypes, Projections, and Their Social Consequences in Italy"></a></p>
+<section id="scaduto-g.-2027.-thinking-about-politics-political-stereotypes-projections-and-their-social-consequences-in-italy.-palgrave-macmillan." class="level4 pub-body">
+<h4 class="anchored" data-anchor-id="scaduto-g.-2027.-thinking-about-politics-political-stereotypes-projections-and-their-social-consequences-in-italy.-palgrave-macmillan."><a href="https://link.springer.com/book/9783032451958"><strong>Scaduto, G.</strong> (2027)</a>. Thinking About Politics: Political Stereotypes, Projections, and Their Social Consequences in Italy. <em>Palgrave Macmillan</em>.</h4>
+<div class="pub-links">
+<p><span class="pub-tag">Book</span> <span class="pub-tag">Forthcoming</span> <a href="https://link.springer.com/book/9783032451958" class="btn-pub"><i class="bi bi-book"></i> Book page</a></p>
+</div>
+</section>
+</div>
+<section id="scaduto-g.-2025.-politicultural-linking-inferences-between-political-and-apolitical-traits.-public-opinion-quarterly-893." class="level4 pub">
+<h4 class="anchored" data-anchor-id="scaduto-g.-2025.-politicultural-linking-inferences-between-political-and-apolitical-traits.-public-opinion-quarterly-893."><a href="https://doi.org/10.1093/poq/nfaf047"><strong>Scaduto, G.</strong> (2025)</a>. Politicultural Linking: Inferences between Political and Apolitical Traits. <em>Public Opinion Quarterly</em>, 89(3).</h4>
+<div class="pub-links">
+<p><a href="https://doi.org/10.1093/poq/nfaf047" class="btn-pub"><i class="bi bi-journal-text"></i> Article</a></p>
+</div>
 <ul>
-<li>This is my theoretical framework and literature review. It contains all the theoretical contributions I brought to the field, from the introduction of “Politicultural Linking”, to the identification of research gaps and promising avanues in the field.</li>
+<li>This is my theoretical framework and literature review. It contains all the theoretical contributions I brought to the field, from the introduction of “Politicultural Linking”, to the identification of research gaps and promising avenues in the field.</li>
 </ul>
 </section>
-<section id="scaduto-g.-negri-f.-2024.-food-for-political-thought-political-inferences-from-apolitical-cues-and-their-social-consequences-in-italy.-south-european-society-and-politics-130." class="level4">
-<h4 class="anchored" data-anchor-id="scaduto-g.-negri-f.-2024.-food-for-political-thought-political-inferences-from-apolitical-cues-and-their-social-consequences-in-italy.-south-european-society-and-politics-130."><a href="https://www.tandfonline.com/doi/full/10.1080/13608746.2024.2411539">Scaduto, G., Negri, F. (2024)</a>. Food for (political) thought: political inferences from apolitical cues and their social consequences in Italy. South European Society and Politics, 1–30.</h4>
+<section id="scaduto-g.-negri-f.-2024.-food-for-political-thought-political-inferences-from-apolitical-cues-and-their-social-consequences-in-italy.-south-european-society-and-politics-291-79108." class="level4 pub">
+<h4 class="anchored" data-anchor-id="scaduto-g.-negri-f.-2024.-food-for-political-thought-political-inferences-from-apolitical-cues-and-their-social-consequences-in-italy.-south-european-society-and-politics-291-79108."><a href="https://doi.org/10.1080/13608746.2024.2411539"><strong>Scaduto, G.</strong>, Negri, F. (2024)</a>. Food for (political) thought: political inferences from apolitical cues and their social consequences in Italy. <em>South European Society and Politics</em>, 29(1), 79–108.</h4>
+<div class="pub-links">
+<p><a href="https://doi.org/10.1080/13608746.2024.2411539" class="btn-pub"><i class="bi bi-journal-text"></i> Article</a> <a href="https://gaetanoscaduto.shinyapps.io/risposteaperte/" class="btn-pub"><i class="bi bi-bar-chart"></i> Shiny app</a> <a href="https://www.unidata.unimib.it/?indagine=inferenze-politiche-da-elementi-apolitici-il-caso-del-cibo-in-italia-2023" class="btn-pub"><i class="bi bi-database"></i> Data</a> <span class="pub-award" title="Best paper by a Junior Researcher, ASSOCOMPOL 2024"><i class="bi bi-trophy"></i> Award</span></p>
+</div>
 <ul>
 <li><p>This paper is the first empirical investigation of Politicultural Linking. It shows that people can form political judgments about others in Italy through lifestyle cues such as food preferences. It does so through a survey vignette experiment fielded in 2023.</p></li>
 <li><p>Awarded “Best paper by a Junior Researcher” by the Italian Political Communication Association (ASSOCOMPOL) in 2024.</p></li>
 <li><p>You can play with some of the data with a ShinyApp <a href="https://gaetanoscaduto.shinyapps.io/risposteaperte/">here</a>.</p></li>
 <li><p>The data is publicly available <a href="https://www.unidata.unimib.it/?indagine=inferenze-politiche-da-elementi-apolitici-il-caso-del-cibo-in-italia-2023">here</a>.</p></li>
-<li><p>Part of the replication code is available <a href="https://github.com/gaetanoscaduto/FFPT">here</a>.</p></li>
 </ul>
 </section>
-<section id="scaduto-g.-negri-f.-decadri-s.-ideology-at-first-sight-a-comparative-study-of-ideological-stereotypes-in-4-european-countries.-submitted-to-political-psychology." class="level4">
-<h4 class="anchored" data-anchor-id="scaduto-g.-negri-f.-decadri-s.-ideology-at-first-sight-a-comparative-study-of-ideological-stereotypes-in-4-european-countries.-submitted-to-political-psychology.">Scaduto, G., Negri, F., Decadri, S. Ideology at First Sight: A Comparative Study of Ideological Stereotypes in 4 European Countries. Submitted to Political Psychology.</h4>
+<section id="scaduto-g.-negri-f.-decadri-s.-2026.-ideology-at-first-sight-a-comparative-study-of-ideological-stereotypes-in-four-european-countries.-international-journal-of-public-opinion-research-384-edag027." class="level4 pub">
+<h4 class="anchored" data-anchor-id="scaduto-g.-negri-f.-decadri-s.-2026.-ideology-at-first-sight-a-comparative-study-of-ideological-stereotypes-in-four-european-countries.-international-journal-of-public-opinion-research-384-edag027."><a href="https://doi.org/10.1093/ijpor/edag027"><strong>Scaduto, G.</strong>, Negri, F., Decadri, S. (2026)</a>. Ideology at first sight: a comparative study of ideological stereotypes in four European countries. <em>International Journal of Public Opinion Research</em>, 38(4), edag027.</h4>
+<div class="pub-links">
+<p><a href="https://doi.org/10.1093/ijpor/edag027" class="btn-pub"><i class="bi bi-journal-text"></i> Article</a></p>
+</div>
 <ul>
-<li><p>In this work, I show that politicultural linking, in the form of political stereotypes, is a well-spread behavior, and fairly consistent, in different cultural and political contexts across Europe.</p></li>
-<li><p>This manuscript is currently under review. I will upload a preprint online upon acceptance.</p></li>
+<li>In this work, I show that politicultural linking, in the form of political stereotypes, is a widespread behavior, and fairly consistent, in different cultural and political contexts across Europe.</li>
 </ul>
 </section>
-<section id="scaduto-g.-negri-f.-decadri-s.-its-the-homophily-stupid-how-apolitical-similarities-affect-political-conversations.-a-cross-country-dynamic-parallel-experiment.-accepted-in-political-behavior." class="level4">
-<h4 class="anchored" data-anchor-id="scaduto-g.-negri-f.-decadri-s.-its-the-homophily-stupid-how-apolitical-similarities-affect-political-conversations.-a-cross-country-dynamic-parallel-experiment.-accepted-in-political-behavior.">Scaduto, G., Negri, F., Decadri, S. It’s the Homophily, Stupid: How Apolitical Similarities Affect Political Conversations. A Cross-Country Dynamic Parallel Experiment. Accepted in Political Behavior.</h4>
+<section id="scaduto-g.-negri-f.-decadri-s.-2025.-its-the-homophily-stupid-how-apolitical-similarities-affect-political-conversations.-political-behavior." class="level4 pub">
+<h4 class="anchored" data-anchor-id="scaduto-g.-negri-f.-decadri-s.-2025.-its-the-homophily-stupid-how-apolitical-similarities-affect-political-conversations.-political-behavior."><a href="https://doi.org/10.1007/s11109-025-10102-x"><strong>Scaduto, G.</strong>, Negri, F., Decadri, S. (2025)</a>. It’s the Homophily, Stupid: How Apolitical Similarities Affect Political Conversations. <em>Political Behavior</em>.</h4>
+<div class="pub-links">
+<p><a href="https://doi.org/10.1007/s11109-025-10102-x" class="btn-pub"><i class="bi bi-journal-text"></i> Article</a> <a href="https://osf.io/preprints/socarxiv/6j8nr_v1" class="btn-pub"><i class="bi bi-file-earmark-text"></i> Preprint</a></p>
+</div>
 <ul>
-<li>In this paper, I show test the possible behavioral consequences of politicultural linking, showing that, while people are able and prone to infer others’ political preferences from apolitical cues, these inferences do not threaten cross-ideological discussion</li>
+<li>In this paper, I test the possible behavioral consequences of politicultural linking, showing that, while people are able and prone to infer others’ political preferences from apolitical cues, these inferences do not threaten cross-ideological discussion.</li>
 <li>Preprint available <a href="https://osf.io/preprints/socarxiv/6j8nr_v1">here</a>.</li>
 </ul>
 </section>
-<section id="tsoulou-malakoudi-a.-goovaerts-i.-scaduto-g.-van-erkel-p.-walgrave-s.-political-others-are-perceived-as-non-politically-different.-under-review-in-the-european-journal-of-political-research." class="level4">
-<h4 class="anchored" data-anchor-id="tsoulou-malakoudi-a.-goovaerts-i.-scaduto-g.-van-erkel-p.-walgrave-s.-political-others-are-perceived-as-non-politically-different.-under-review-in-the-european-journal-of-political-research.">Tsoulou-Malakoudi, A., Goovaerts, I., Scaduto, G., Van Erkel, P., Walgrave, S. Political others are perceived as non-politically different. Under review in the European Journal of Political Research.</h4>
+<section id="tsoulou-malakoudi-a.-goovaerts-i.-scaduto-g.-van-erkel-p.-walgrave-s.-political-others-are-perceived-as-non-politically-different.-rr-in-european-journal-of-political-research." class="level4 pub">
+<h4 class="anchored" data-anchor-id="tsoulou-malakoudi-a.-goovaerts-i.-scaduto-g.-van-erkel-p.-walgrave-s.-political-others-are-perceived-as-non-politically-different.-rr-in-european-journal-of-political-research.">Tsoulou-Malakoudi, A., Goovaerts, I., <strong>Scaduto, G.</strong>, Van Erkel, P., Walgrave, S. Political others are perceived as non-politically different. R&amp;R in <em>European Journal of Political Research</em>.</h4>
+<div class="pub-links">
+<p><span class="pub-tag">R&amp;R</span></p>
+</div>
 <ul>
 <li>Exploring the other side of politicultural linking: what do people assume about your apolitical characteristics when they learn about your political preferences? The study is focused on Belgium, with data so cool that it made me move there!</li>
 </ul>
 </section>
-<section id="goovaerts-i.-tsoulou-malakoudi-a.-scaduto-g.-feitosa-f.-lefevere-j.-divided-beyond-politics-how-perceptions-of-non-political-differences-are-linked-to-affective-polarization-among-citizens.-under-review-in-european-political-science-review." class="level4">
-<h4 class="anchored" data-anchor-id="goovaerts-i.-tsoulou-malakoudi-a.-scaduto-g.-feitosa-f.-lefevere-j.-divided-beyond-politics-how-perceptions-of-non-political-differences-are-linked-to-affective-polarization-among-citizens.-under-review-in-european-political-science-review.">Goovaerts, I., Tsoulou-Malakoudi, A., Scaduto, G., Feitosa, F., Lefevere, J. Divided Beyond Politics: How Perceptions of Non-Political Differences Are Linked to Affective Polarization Among Citizens. Under review in European Political Science Review.</h4>
+<section id="goovaerts-i.-tsoulou-malakoudi-a.-scaduto-g.-feitosa-f.-lefevere-j.-2026.-divided-beyond-politics-how-perceptions-of-non-political-differentness-are-linked-to-affective-polarization-among-citizens.-electoral-studies-104-103145." class="level4 pub">
+<h4 class="anchored" data-anchor-id="goovaerts-i.-tsoulou-malakoudi-a.-scaduto-g.-feitosa-f.-lefevere-j.-2026.-divided-beyond-politics-how-perceptions-of-non-political-differentness-are-linked-to-affective-polarization-among-citizens.-electoral-studies-104-103145."><a href="https://doi.org/10.1016/j.electstud.2026.103145">Goovaerts, I., Tsoulou-Malakoudi, A., <strong>Scaduto, G.</strong>, Feitosa, F., Lefevere, J. (2026)</a>. Divided beyond politics: How perceptions of non-political differentness are linked to affective polarization among citizens. <em>Electoral Studies</em>, 104, 103145.</h4>
+<div class="pub-links">
+<p><a href="https://doi.org/10.1016/j.electstud.2026.103145" class="btn-pub"><i class="bi bi-journal-text"></i> Article</a></p>
+</div>
 <ul>
-<li>Trying to dig deeper in the relationship between politicultural linking and affective polarization!</li>
+<li>Trying to dig deeper into the relationship between politicultural linking and affective polarization!</li>
 </ul>
 </section>
 </section>
 <section id="political-communication" class="level2">
 <h2 class="anchored" data-anchor-id="political-communication">Political Communication</h2>
-<section id="decadri-s.-mancosu-m.-negri-f.-scaduto-g.-aligning-emotions-a-comparative-analysis-of-text-and-imagery-by-european-party-leaders-on-instagram.-the-international-journal-of-presspolitics." class="level4">
-<h4 class="anchored" data-anchor-id="decadri-s.-mancosu-m.-negri-f.-scaduto-g.-aligning-emotions-a-comparative-analysis-of-text-and-imagery-by-european-party-leaders-on-instagram.-the-international-journal-of-presspolitics."><a href="https://doi.org/10.1177/19401612251339107">Decadri, S., Mancosu, M., Negri, F., Scaduto, G.</a> Aligning Emotions: A Comparative Analysis of Text and Imagery by European Party Leaders on Instagram. The International Journal of Press/Politics.</h4>
+<section id="decadri-s.-mancosu-m.-negri-f.-scaduto-g.-2025.-aligning-emotions-a-comparative-analysis-of-text-and-imagery-by-european-party-leaders-on-instagram.-the-international-journal-of-presspolitics." class="level4 pub">
+<h4 class="anchored" data-anchor-id="decadri-s.-mancosu-m.-negri-f.-scaduto-g.-2025.-aligning-emotions-a-comparative-analysis-of-text-and-imagery-by-european-party-leaders-on-instagram.-the-international-journal-of-presspolitics."><a href="https://doi.org/10.1177/19401612251339107">Decadri, S., Mancosu, M., Negri, F., <strong>Scaduto, G.</strong> (2025)</a>. Aligning Emotions: A Comparative Analysis of Text and Imagery by European Party Leaders on Instagram. <em>The International Journal of Press/Politics</em>.</h4>
+<div class="pub-links">
+<p><a href="https://doi.org/10.1177/19401612251339107" class="btn-pub"><i class="bi bi-journal-text"></i> Article</a></p>
+</div>
 <ul>
 <li>In this paper, we use computational methods to explore EU politicians’ communication, with a particular focus on the peculiarity of the visual and textual features contained in populist politicians’ messages.</li>
 <li>Computational methods!</li>
 </ul>
 </section>
-<section id="mancosu-m.-scaduto-g.-2024.crowds-and-smiles-visual-opportunity-structures-and-the-communication-of-european-political-leaders-during-the-covid-19-pandemic.-mass-communication-society.-mass-communication-and-society-1-26." class="level4">
-<h4 class="anchored" data-anchor-id="mancosu-m.-scaduto-g.-2024.crowds-and-smiles-visual-opportunity-structures-and-the-communication-of-european-political-leaders-during-the-covid-19-pandemic.-mass-communication-society.-mass-communication-and-society-1-26."><a href="https://www.tandfonline.com/doi/full/10.1080/15205436.2024.2351980">Mancosu, M., Scaduto, G. (2024).</a>“Crowds and Smiles: Visual Opportunity Structures and the Communication of European Political Leaders during the Covid-19 Pandemic”. Mass Communication &amp; Society. <em>Mass Communication and Society</em>, 1-26.</h4>
+<section id="mancosu-m.-scaduto-g.-2024.-crowds-and-smiles-visual-opportunity-structures-and-the-communication-of-european-political-leaders-during-the-covid-19-pandemic.-mass-communication-and-society-126." class="level4 pub">
+<h4 class="anchored" data-anchor-id="mancosu-m.-scaduto-g.-2024.-crowds-and-smiles-visual-opportunity-structures-and-the-communication-of-european-political-leaders-during-the-covid-19-pandemic.-mass-communication-and-society-126."><a href="https://doi.org/10.1080/15205436.2024.2351980">Mancosu, M., <strong>Scaduto, G.</strong> (2024)</a>. Crowds and Smiles: Visual Opportunity Structures and the Communication of European Political Leaders during the Covid-19 Pandemic. <em>Mass Communication and Society</em>, 1–26.</h4>
+<div class="pub-links">
+<p><a href="https://doi.org/10.1080/15205436.2024.2351980" class="btn-pub"><i class="bi bi-journal-text"></i> Article</a></p>
+</div>
 <ul>
-<li>Exploring in depth the visual features of the Instagram communications of political leaders in 28 EU countries during the COVID-19 pandemic. Main takeaways: when COVID hits harder, politicians smile less online! There’s no reason to smile on the face of disaster, right?</li>
+<li>Exploring in depth the visual features of the Instagram communications of political leaders in 28 EU countries during the COVID-19 pandemic. Main takeaways: when COVID hits harder, politicians smile less online! There’s no reason to smile in the face of disaster, right?</li>
 </ul>
 </section>
-<section id="scaduto-g.-mancosu-m.-2022.-lacrime-di-coccodrillo-variazioni-nel-contenuto-visuale-su-instagram-dei-politici-populisti-e-mainstream-durante-la-pandemia.-comunicazione-politica-232-255-276." class="level4">
-<h4 class="anchored" data-anchor-id="scaduto-g.-mancosu-m.-2022.-lacrime-di-coccodrillo-variazioni-nel-contenuto-visuale-su-instagram-dei-politici-populisti-e-mainstream-durante-la-pandemia.-comunicazione-politica-232-255-276."><a href="https://www.rivisteweb.it/doi/10.3270/104851">Scaduto, G., Mancosu, M. (2022).</a> Lacrime di coccodrillo? Variazioni nel contenuto visuale su Instagram dei politici populisti e mainstream durante la pandemia. <em>Comunicazione politica</em>, <em>23</em>(2), 255-276.</h4>
+<section id="scaduto-g.-mancosu-m.-2022.-lacrime-di-coccodrillo-variazioni-nel-contenuto-visuale-su-instagram-dei-politici-populisti-e-mainstream-durante-la-pandemia.-comunicazione-politica-232-255276." class="level4 pub">
+<h4 class="anchored" data-anchor-id="scaduto-g.-mancosu-m.-2022.-lacrime-di-coccodrillo-variazioni-nel-contenuto-visuale-su-instagram-dei-politici-populisti-e-mainstream-durante-la-pandemia.-comunicazione-politica-232-255276."><a href="https://doi.org/10.3270/104851"><strong>Scaduto, G.</strong>, Mancosu, M. (2022)</a>. Lacrime di coccodrillo? Variazioni nel contenuto visuale su Instagram dei politici populisti e mainstream durante la pandemia. <em>Comunicazione Politica</em>, 23(2), 255–276.</h4>
+<div class="pub-links">
+<p><a href="https://doi.org/10.3270/104851" class="btn-pub"><i class="bi bi-journal-text"></i> Article</a></p>
+</div>
 <ul>
-<li>The very first paper I ever worked on, in Italian. Tries to investigate one simple question: do political leaders in Italy smile less on Instagram when there are more deaths by Covid? And are there differences between populist and non-populist?</li>
+<li>The very first paper I ever worked on, in Italian. Tries to investigate one simple question: do political leaders in Italy smile less on Instagram when there are more deaths by Covid? And are there differences between populist and non-populist leaders?</li>
 </ul>
 </section>
-<section id="scaduto-g-negri-f.-2024.-the-pundit-paradox-exploring-the-mismatch-between-supply-and-demand-in-italian-political-talk-show-guests.-comunicazione-politica." class="level4">
-<h4 class="anchored" data-anchor-id="scaduto-g-negri-f.-2024.-the-pundit-paradox-exploring-the-mismatch-between-supply-and-demand-in-italian-political-talk-show-guests.-comunicazione-politica."><a href="https://www.rivisteweb.it/doi/10.3270/115244">Scaduto, G, Negri, F. (2024)</a>. The Pundit Paradox: Exploring the Mismatch between Supply and Demand in Italian Political Talk Show Guests. Comunicazione Politica.</h4>
+<section id="scaduto-g.-negri-f.-2024.-the-pundit-paradox-exploring-the-mismatch-between-supply-and-demand-in-italian-political-talk-show-guests.-comunicazione-politica." class="level4 pub">
+<h4 class="anchored" data-anchor-id="scaduto-g.-negri-f.-2024.-the-pundit-paradox-exploring-the-mismatch-between-supply-and-demand-in-italian-political-talk-show-guests.-comunicazione-politica."><a href="https://www.rivisteweb.it/doi/10.3270/115244"><strong>Scaduto, G.</strong>, Negri, F. (2024)</a>. The Pundit Paradox: Exploring the Mismatch between Supply and Demand in Italian Political Talk Show Guests. <em>Comunicazione Politica</em>.</h4>
+<div class="pub-links">
+<p><a href="https://www.rivisteweb.it/doi/10.3270/115244" class="btn-pub"><i class="bi bi-journal-text"></i> Article</a> <a href="https://gaetanoscaduto.shinyapps.io/talkshows/" class="btn-pub"><i class="bi bi-bar-chart"></i> Shiny app</a> <a href="https://github.com/gaetanoscaduto/Pundit_Paradox_Rep_Files" class="btn-pub"><i class="bi bi-code-slash"></i> Data &amp; code</a></p>
+</div>
 <ul>
 <li><p>Did you know that political pundits on Italian Talk shows are older, male journalists, while the public trust younger, female experts more? If you read this paper, you would know!</p></li>
 <li><p>You can find a ShinyApp to play with the data from this project <a href="https://gaetanoscaduto.shinyapps.io/talkshows/">here</a>.</p></li>
 <li><p>You can find the data and replication files for this project <a href="https://github.com/gaetanoscaduto/Pundit_Paradox_Rep_Files">here</a>.</p></li>
 </ul>
 </section>
-<section id="bertero-a-scaduto-g.-2023.-a-midsummer-nights-dream-political-communication-during-the-italian-2022-electoral-campaign.-italian-journal-of-electoral-studies-qoe-ijes." class="level4">
-<h4 class="anchored" data-anchor-id="bertero-a-scaduto-g.-2023.-a-midsummer-nights-dream-political-communication-during-the-italian-2022-electoral-campaign.-italian-journal-of-electoral-studies-qoe-ijes."><a href="https://oaj.fupress.net/index.php/qoe/article/view/14224">Bertero, A, Scaduto, G</a>. (2023). A midsummer night’s dream: political communication during the Italian 2022 electoral campaign. Italian Journal of Electoral Studies QOE-IJES.</h4>
+<section id="bertero-a.-scaduto-g.-2023.-a-midsummer-nights-dream-political-communication-during-the-italian-2022-electoral-campaign.-italian-journal-of-electoral-studies-qoe-ijes-861-1328." class="level4 pub">
+<h4 class="anchored" data-anchor-id="bertero-a.-scaduto-g.-2023.-a-midsummer-nights-dream-political-communication-during-the-italian-2022-electoral-campaign.-italian-journal-of-electoral-studies-qoe-ijes-861-1328."><a href="https://doi.org/10.36253/qoe-14224">Bertero, A., <strong>Scaduto, G.</strong> (2023)</a>. A midsummer night’s dream: political communication during the Italian 2022 electoral campaign. <em>Italian Journal of Electoral Studies QOE-IJES</em>, 86(1), 13–28.</h4>
+<div class="pub-links">
+<p><a href="https://doi.org/10.36253/qoe-14224" class="btn-pub"><i class="bi bi-journal-text"></i> Article</a></p>
+</div>
 <ul>
 <li>What did political leaders talk about online during the 2022 electoral campaign? Find out here!</li>
 </ul>
+</section>
+<section id="scaduto-g.-2027.-chapter-11.-party-communication-and-the-role-of-images-visual-analysis.-in-close-c.-legein-t.-eds.-researching-party-politics-data-methods-and-good-practices." class="level4 pub">
+<h4 class="anchored" data-anchor-id="scaduto-g.-2027.-chapter-11.-party-communication-and-the-role-of-images-visual-analysis.-in-close-c.-legein-t.-eds.-researching-party-politics-data-methods-and-good-practices."><strong>Scaduto, G.</strong> (2027). Chapter 11. Party Communication and the Role of Images (Visual Analysis). In Close, C., Legein, T. (Eds.), <em>Researching party politics: Data, methods and (good) practices</em>.</h4>
+<div class="pub-links">
+<p><span class="pub-tag">Book chapter</span> <span class="pub-tag">Forthcoming</span></p>
+</div>
 </section>
 </section>
 <section id="journalism-studies" class="level2">
@@ -267,30 +335,45 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="other-projects" class="level2">
 <h2 class="anchored" data-anchor-id="other-projects">Other projects</h2>
-<section id="respi-c.-gui-m.-scaduto-g.-serini-m.-pizzul-d.-gerosa-t.-lutz-c.-2024.-lower-cynicism-not-higher-literacy-promotes-protective-behavior-exploring-the-privacy-exception-in-the-digital-inequality-framework.-social-science-computer-review." class="level4">
-<h4 class="anchored" data-anchor-id="respi-c.-gui-m.-scaduto-g.-serini-m.-pizzul-d.-gerosa-t.-lutz-c.-2024.-lower-cynicism-not-higher-literacy-promotes-protective-behavior-exploring-the-privacy-exception-in-the-digital-inequality-framework.-social-science-computer-review."><a href="https://doi.org/10.1177/%2008944393251341201">Respi, C., Gui, M., Scaduto, G., Serini, M., Pizzul, D., Gerosa, T., &amp; Lutz, C. (2024).</a> Lower Cynicism, Not Higher Literacy, Promotes Protective Behavior: Exploring the “privacy exception” in the Digital Inequality Framework. Social Science Computer Review.</h4>
+<section id="respi-c.-gui-m.-scaduto-g.-serini-m.-pizzul-d.-gerosa-t.-lutz-c.-2025.-lower-cynicism-not-higher-literacy-promotes-protective-behavior-exploring-the-privacy-exception-in-the-digital-inequality-framework.-social-science-computer-review." class="level4 pub">
+<h4 class="anchored" data-anchor-id="respi-c.-gui-m.-scaduto-g.-serini-m.-pizzul-d.-gerosa-t.-lutz-c.-2025.-lower-cynicism-not-higher-literacy-promotes-protective-behavior-exploring-the-privacy-exception-in-the-digital-inequality-framework.-social-science-computer-review."><a href="https://doi.org/10.1177/08944393251341201">Respi, C., Gui, M., <strong>Scaduto, G.</strong>, Serini, M., Pizzul, D., Gerosa, T., Lutz, C. (2025)</a>. Lower Cynicism, Not Higher Literacy, Promotes Protective Behavior: Exploring the “privacy exception” in the Digital Inequality Framework. <em>Social Science Computer Review</em>.</h4>
+<div class="pub-links">
+<p><a href="https://doi.org/10.1177/08944393251341201" class="btn-pub"><i class="bi bi-journal-text"></i> Article</a></p>
+</div>
 <ul>
-<li>A paper about the factors affecting privacy protection behavior online, linked to the “VDATA” project I collaborated with in 2023. In this aper, I dealt with the analysis together with Tiziano Gerosa, using structural equation models (with lavaan!). Super fun!</li>
+<li>A paper about the factors affecting privacy protection behavior online, linked to the “VDATA” project I collaborated with in 2023. In this paper, I dealt with the analysis together with Tiziano Gerosa, using structural equation models (with lavaan!). Super fun!</li>
 </ul>
 </section>
-<section id="scaduto-g.-2022.-gli-algoritmi-di-computer-vision-una-guida-alluso-per-le-scienze-politiche-e-sociali.-polis-362-315-332." class="level4">
-<h4 class="anchored" data-anchor-id="scaduto-g.-2022.-gli-algoritmi-di-computer-vision-una-guida-alluso-per-le-scienze-politiche-e-sociali.-polis-362-315-332."><a href="https://www.rivisteweb.it/doi/10.1424/104525">Scaduto, G. (2022)</a>. Gli algoritmi di computer vision: una guida all’uso per le scienze politiche e sociali. <em>Polis</em>, <em>36</em>(2), 315-332.</h4>
+<section id="scaduto-g.-2022.-gli-algoritmi-di-computer-vision-una-guida-alluso-per-le-scienze-politiche-e-sociali.-polis-362-315332." class="level4 pub">
+<h4 class="anchored" data-anchor-id="scaduto-g.-2022.-gli-algoritmi-di-computer-vision-una-guida-alluso-per-le-scienze-politiche-e-sociali.-polis-362-315332."><a href="https://www.rivisteweb.it/doi/10.1424/104525"><strong>Scaduto, G.</strong> (2022)</a>. Gli algoritmi di computer vision: una guida all’uso per le scienze politiche e sociali. <em>Polis</em>, 36(2), 315–332.</h4>
+<div class="pub-links">
+<p><a href="https://www.rivisteweb.it/doi/10.1424/104525" class="btn-pub"><i class="bi bi-journal-text"></i> Article</a></p>
+</div>
 <ul>
-<li>Dealing with IA and machine learning before ChatGTP, Midjourneys and all those guys were cool.</li>
+<li>Dealing with AI and machine learning before ChatGPT, Midjourney, and all those guys were cool.</li>
 </ul>
 </section>
-<section id="decadri-s.-negri-f.-scaduto-g.-visual-conjoint-experiments-in-social-scientific-research-a-semi-systematic-review-and-a-protocol-blueprint-for-cross-country-applications.-submitted." class="level4">
-<h4 class="anchored" data-anchor-id="decadri-s.-negri-f.-scaduto-g.-visual-conjoint-experiments-in-social-scientific-research-a-semi-systematic-review-and-a-protocol-blueprint-for-cross-country-applications.-submitted.">Decadri, S., Negri, F., Scaduto, G. Visual Conjoint Experiments in Social-Scientific Research: A Semi-Systematic Review and a Protocol Blueprint for Cross-Country Applications. Submitted.</h4>
+<section id="decadri-s.-negri-f.-scaduto-g..-visual-conjoint-experiments-in-social-scientific-research-a-semi-systematic-review-and-a-protocol-blueprint-for-cross-country-applications.-rr-in-quality-quantity." class="level4 pub">
+<h4 class="anchored" data-anchor-id="decadri-s.-negri-f.-scaduto-g..-visual-conjoint-experiments-in-social-scientific-research-a-semi-systematic-review-and-a-protocol-blueprint-for-cross-country-applications.-rr-in-quality-quantity.">Decadri, S., Negri, F., <strong>Scaduto, G.</strong>. Visual Conjoint Experiments in Social-Scientific Research: A Semi-Systematic Review and a Protocol Blueprint for Cross-Country Applications. R&amp;R in <em>Quality &amp; Quantity</em>.</h4>
+<div class="pub-links">
+<p><span class="pub-tag">R&amp;R</span></p>
+</div>
 <ul>
 <li>A methodological review about one of the coolest new methods out there: visual conjoint experiments!</li>
 </ul>
+</section>
+<section id="negri-f.-scaduto-g.-2024.-le-politologhe-e-i-politologi-tra-scienza-e-dibattito-pubblico.-in-verzichelli-l.-ed.-la-scienza-politica-italiana-50-anni-dopo.-il-mulino." class="level4 pub">
+<h4 class="anchored" data-anchor-id="negri-f.-scaduto-g.-2024.-le-politologhe-e-i-politologi-tra-scienza-e-dibattito-pubblico.-in-verzichelli-l.-ed.-la-scienza-politica-italiana-50-anni-dopo.-il-mulino.">Negri, F., <strong>Scaduto, G.</strong> (2024). Le «politologhe» e i «politologi» tra scienza e dibattito pubblico. In Verzichelli, L. (Ed.), <em>La Scienza Politica Italiana, 50 anni dopo</em>. Il Mulino.</h4>
+<div class="pub-links">
+<p><span class="pub-tag">Book chapter</span></p>
+</div>
 </section>
 </section>
 <section id="other-non-academic-things-i-wrote" class="level2">
 <h2 class="anchored" data-anchor-id="other-non-academic-things-i-wrote">Other (non-academic) things I wrote</h2>
 <ul>
-<li><p><a href="publications/TESI_merged.pdf">My MA thesis</a>! (In italian) “Un paese di musichette mentre fuori c’è la morte? Indagine sulla comunicazione dei politici italiani su Instagram durante la pandemia di Covid-19”. Thesis supervisor: prof. Moreno Mancosu.</p></li>
-<li><p><a href="publications/Tesi_triennale.pdf">My BA thesis</a>! (In italian) “Teoria della scelta sociale”. Thesis supervisor: prof. Giacomo Como.</p></li>
+<li><p><a href="publications/TESI_merged.pdf">My MA thesis</a>! (in Italian) “Un paese di musichette mentre fuori c’è la morte? Indagine sulla comunicazione dei politici italiani su Instagram durante la pandemia di Covid-19”. Thesis supervisor: prof. Moreno Mancosu.</p></li>
+<li><p><a href="publications/Tesi_triennale.pdf">My BA thesis</a>! (in Italian) “Teoria della scelta sociale”. Thesis supervisor: prof. Giacomo Como.</p></li>
 <li><p>You can find several light-reading articles about politics and other stuff on the <a href="https://nienteditwee.blogspot.com/">personal blog</a> [in Italian] I used to write on a couple of years ago. Among those you’ll find…</p>
 <ul>
 <li><p>Three super-long articles about the Conte II government crisis <a href="https://nienteditwee.blogspot.com/2021/01/capire-la-crisi-racconto-autoironico.html">[Part 1]</a>, <a href="https://nienteditwee.blogspot.com/2021/02/lintermezzo-dal-conte-ter-mario-draghi.html">[Part 2]</a>, <a href="https://nienteditwee.blogspot.com/2021/02/continuare-capire-la-crisi.html">[Part 3]</a>.</p></li>
@@ -299,12 +382,39 @@ ul.task-list li input[type="checkbox"] {
 </ul></li>
 <li><p>In April 2024 I gave a recreational presentation about “Fermat’s Last Theorem” at the M2P Staff Meeting (University of Antwerp). You can find the slides, summarizing the story, <a href="https://github.com/gaetanoscaduto/other-stuff/blob/main/Fermat%E2%80%99s%20Last%20Problem%20(2).pdf">here</a>.</p></li>
 </ul>
+
+
 </section>
-</div>
-
-
 
 </main> <!-- /main -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  // 1. Language switcher: makes the EN / NL / IT navbar links point to the same page in the other language.
+  var roots = { EN: "/", NL: "/nl/", IT: "/it/" };
+  var path = location.pathname;
+  var file = path.split("/").pop() || "index.html";
+  var current = /^\/nl\//.test(path) ? "NL" : /^\/it\//.test(path) ? "IT" : "EN";
+  document.querySelectorAll(".navbar a.nav-link").forEach(function (a) {
+    var label = a.textContent.trim();
+    if (roots[label]) {
+      a.href = roots[label] + file;
+      a.classList.add("lang-link");
+      a.classList.toggle("lang-current", label === current);
+      a.classList.remove("active");
+    }
+  });
+
+  // 2. Age: <span class="age" data-birth="YYYY-MM-DD">27</span> is replaced by the current age.
+  document.querySelectorAll(".age[data-birth]").forEach(function (el) {
+    var b = el.getAttribute("data-birth").split("-").map(Number);
+    var now = new Date();
+    var age = now.getFullYear() - b[0];
+    if (now.getMonth() + 1 < b[1] || (now.getMonth() + 1 === b[1] && now.getDate() < b[2])) age--;
+    if (age > 0) el.textContent = age;
+  });
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -378,7 +488,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/gaetanoscaduto\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -706,6 +816,44 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Gaetano Scaduto</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="mailto:g.scaduto@tilburguniversity.edu">
+      <i class="bi bi-envelope" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/gaetanoscaduto">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/gaetano-scaduto-92b6981ba/">
+      <i class="bi bi-linkedin" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://scholar.google.com/citations?user=wwCghGwAAAAJ">
+      <i class="bi bi-mortarboard" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 

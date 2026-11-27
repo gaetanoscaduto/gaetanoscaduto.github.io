@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -33,16 +36,17 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a0f9fd0d421825b736dc1bbcbcba2219.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6ade0c4ca769f6f73cae6191e83d9844.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,6 +77,14 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="In the media – Gaetano Scaduto">
+<meta property="og:description" content="Gaetano Scaduto, Assistant Professor of Sociology at Tilburg University. Political sociology, social psychology, and political communication.">
+<meta property="og:image" content="https://gaetanoscaduto.github.io/images/portrait.jpeg">
+<meta property="og:site_name" content="Gaetano Scaduto">
+<meta name="twitter:title" content="In the media – Gaetano Scaduto">
+<meta name="twitter:description" content="Gaetano Scaduto, Assistant Professor of Sociology at Tilburg University. Political sociology, social psychology, and political communication.">
+<meta name="twitter:image" content="https://gaetanoscaduto.github.io/images/portrait.jpeg">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -121,11 +133,25 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Contacts</span></a>
   </li>  
 </ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">EN</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./nl/index.html"> 
+<span class="menu-text">NL</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./it/index.html"> 
+<span class="menu-text">IT</span></a>
+  </li>  
+</ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools tools-wide">
     <a href="https://github.com/gaetanoscaduto" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-github"></i></a>
     <a href="https://www.linkedin.com/in/gaetano-scaduto-92b6981ba/" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-linkedin"></i></a>
-    <a href="https://scholar.google.com/citations?user=CjeVWvQAAAAJ&amp;hl=it&amp;oi=ao" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-scholar"></i></a>
+    <a href="https://scholar.google.com/citations?user=wwCghGwAAAAJ" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-mortarboard"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -159,41 +185,56 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<style>
-  body {
-  background-image: url("./backgrounds/background_ag1.jpeg");
-   background-attachment: fixed;
-  background-size: cover;
-  background-repeat: no-repeat;
-}
-  
-.text-background {
-    background-color: rgba(256, 256, 256, 0.8); 
-    color: black; /* White text for contrast */
-    padding: 5px 10px; /* Padding around text */
-    display: inline-block; /* Ensures the background only takes up necessary space */
-}
-</style>
-<div class="text-background">
 <p>In this section, you can find occurrences where my research has been featured in the media</p>
-<p>Radio</p>
+<p><span class="list-label">Radio</span></p>
+<div class="media-list">
 <ul>
 <li><a href="https://www.radioinblu.it/streaming/?vid=0_4i5p4bw4">Buongiorno InBlu 23/01/2025</a>, Radio InBlu 2000.</li>
 <li><a href="https://www.radioinblu.it/streaming/?vid=0_onrwcs4r">Buongiorno InBlu 25/10/2024</a>, Radio InBlu 2000.</li>
 </ul>
-<p>Online media:</p>
+</div>
+<p><span class="list-label">Online media:</span></p>
+<div class="media-list">
 <ul>
-<li><p>‘“<a href="https://sampol.be/2026/05/bella-ciao-het-begin-van-het-einde-voor-meloni">Bella Ciao! Het begin van het einde voor Meloni?</a>’. Samenleving &amp; Politiek. May 2026.</p></li>
-<li><p>“<a href="https://lavoce.info/archives/106804/talk-show-politici-lo-specchio-di-unitalia-polarizzata/">Talk-show politici, lo specchio di un’Italia polarizzata</a>” (with Negri F., in Italian)<strong>.</strong> LaVoce.info. January 2025.</p></li>
+<li><p>“<a href="https://sampol.be/2026/05/bella-ciao-het-begin-van-het-einde-voor-meloni">Bella Ciao! Het begin van het einde voor Meloni?</a>”. Samenleving &amp; Politiek. May 2026.</p></li>
+<li><p>“<a href="https://lavoce.info/archives/106804/talk-show-politici-lo-specchio-di-unitalia-polarizzata/">Talk-show politici, lo specchio di un’Italia polarizzata</a>” (with Negri F., in Italian). LaVoce.info. January 2025.</p></li>
 <li><p>‘<a href="https://www.sampol.be/2024/12/ze-zijn-niet-zoals-wij-hoe-kiezers-kijken-naar-andere-kiezers">“Ze zijn niet zoals wij”: hoe kiezers kijken naar andere kiezers</a>’ (with Tsoulou-Malakoudi, A. &amp; Goovaerts, I., in Dutch). Samenleving &amp; Politiek. December 2024.</p></li>
 <li><p>“<a href="https://theloop.ecpr.eu/what-your-menu-choice-says-about-your-politics/">What your menu choice says about your politics</a>” (with Negri F.). The Loop. October 2024.</p></li>
-<li><p>“<a href="https://lavoce.info/archives/106171/dimmi-cosa-mangi-e-ti-diro-che-partito-voti/">Dimmi cosa mangi e ti dirò che partito voti</a>” (with Negri F., in Italian)<strong>.</strong> LaVoce.info. October 2024.</p></li>
+<li><p>“<a href="https://lavoce.info/archives/106171/dimmi-cosa-mangi-e-ti-diro-che-partito-voti/">Dimmi cosa mangi e ti dirò che partito voti</a>” (with Negri F., in Italian). LaVoce.info. October 2024.</p></li>
 </ul>
 </div>
 
 
 
 </main> <!-- /main -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  // 1. Language switcher: makes the EN / NL / IT navbar links point to the same page in the other language.
+  var roots = { EN: "/", NL: "/nl/", IT: "/it/" };
+  var path = location.pathname;
+  var file = path.split("/").pop() || "index.html";
+  var current = /^\/nl\//.test(path) ? "NL" : /^\/it\//.test(path) ? "IT" : "EN";
+  document.querySelectorAll(".navbar a.nav-link").forEach(function (a) {
+    var label = a.textContent.trim();
+    if (roots[label]) {
+      a.href = roots[label] + file;
+      a.classList.add("lang-link");
+      a.classList.toggle("lang-current", label === current);
+      a.classList.remove("active");
+    }
+  });
+
+  // 2. Age: <span class="age" data-birth="YYYY-MM-DD">27</span> is replaced by the current age.
+  document.querySelectorAll(".age[data-birth]").forEach(function (el) {
+    var b = el.getAttribute("data-birth").split("-").map(Number);
+    var now = new Date();
+    var age = now.getFullYear() - b[0];
+    if (now.getMonth() + 1 < b[1] || (now.getMonth() + 1 === b[1] && now.getDate() < b[2])) age--;
+    if (age > 0) el.textContent = age;
+  });
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -267,7 +308,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/gaetanoscaduto\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -595,6 +636,44 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Gaetano Scaduto</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="mailto:g.scaduto@tilburguniversity.edu">
+      <i class="bi bi-envelope" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/gaetanoscaduto">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/gaetano-scaduto-92b6981ba/">
+      <i class="bi bi-linkedin" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://scholar.google.com/citations?user=wwCghGwAAAAJ">
+      <i class="bi bi-mortarboard" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 

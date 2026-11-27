@@ -1,0 +1,388 @@
+/*-- scss:defaults --*/
+
+// ---------------------------------------------------------------
+// Mediterranean theme — all site-wide colors and fonts live here.
+// Change a value once and it updates on every page.
+// ---------------------------------------------------------------
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap');
+
+// Palette (inspired by Agrigento's tufa stone, terracotta roofs and olives)
+$sand:        #F7F1E7;   // page background
+$sand-deep:   #EFE5D3;   // subtle panels
+$paper:       #FFFDF9;   // cards
+$ink:         #2B2118;   // text + navbar
+$ink-soft:    #5C4E40;   // secondary text
+$terracotta:  #A4532A;   // main accent (links, buttons)
+$terracotta-light: #C9824F;
+$olive:       #6B7B3A;   // secondary accent
+$line:        #E3D6C1;   // borders
+
+// Bootstrap / Quarto variables
+$body-bg:      $sand;
+$body-color:   $ink;
+$primary:      $terracotta;
+$secondary:    $olive;
+$link-color:   $terracotta;
+$link-decoration: none;
+$link-hover-color: darken($terracotta, 10%);
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family:   "Source Serif 4", Georgia, serif;
+$headings-font-weight:   600;
+$headings-color:         $ink;
+$font-size-root:         17px;
+$line-height-base:       1.7;
+
+$navbar-bg:        $ink;
+$navbar-fg:        #EFE3CF;
+$navbar-hl:        $terracotta-light;
+
+$footer-bg:        $ink;
+$footer-fg:        #EFE3CF;
+
+$toc-color:        $ink-soft;
+$border-radius:    10px;
+
+/*-- scss:rules --*/
+
+// ---------- General ----------
+body { -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+
+#quarto-content a:not(.btn-pub):not(.nav-link):not(.home-card) {
+  text-decoration: underline;
+  text-decoration-color: rgba($terracotta, .35);
+  text-underline-offset: 3px;
+  &:hover { text-decoration-color: $terracotta; }
+}
+
+.navbar { box-shadow: 0 1px 0 rgba(0,0,0,.15); }
+.navbar-brand .navbar-title {
+  font-family: $headings-font-family;
+  font-weight: 600;
+  font-size: 1.25rem;
+  letter-spacing: .01em;
+}
+.navbar .nav-link { font-size: .92rem; }
+.navbar .nav-link.active { border-bottom: 2px solid $terracotta-light; }
+
+// Page title block
+.quarto-title .title {
+  font-size: 2.4rem;
+  margin-bottom: .2rem;
+}
+.quarto-title-block { padding-top: 1.5rem; }
+
+h2 {
+  margin-top: 2.5rem;
+  padding-bottom: .35rem;
+  border-bottom: 1px solid $line;
+}
+h2.anchored::after { display: none; }
+
+figure img, p > img { border-radius: 8px; }
+figcaption { color: $ink-soft; font-style: italic; }
+
+// Old per-page wrapper: now a transparent, neutral container.
+.text-background {
+  display: block;
+  background: none;
+  padding: 0;
+}
+
+// ---------- Homepage ----------
+.hero {
+  position: relative;
+  min-height: 46vh;
+  margin: 0 calc(50% - 50vw) 0;   // full bleed
+  background-size: cover;
+  background-position: center 62%;
+  display: flex;
+  align-items: flex-end;
+  &::before {
+    content: "";
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba($ink,0) 35%, rgba($ink,.7) 100%);
+  }
+  .hero-inner {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.5rem 2rem;
+  }
+  .hero-title {
+    font-family: $headings-font-family;
+    font-weight: 600;
+    line-height: 1.1;
+    color: #fff;
+    font-size: clamp(2.6rem, 6vw, 4.2rem);
+    margin: 0;
+    border: 0;
+    text-shadow: 0 2px 18px rgba(0,0,0,.25);
+  }
+}
+
+.home-intro {
+  max-width: 1100px;
+  margin: 2.5rem auto 0;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: 3rem;
+  align-items: start;
+  .home-text p:first-child { font-size: 1.12rem; }
+  .home-photo img {
+    width: 100%;
+    max-width: 360px;
+    border-radius: 14px;
+    box-shadow: 0 18px 40px -18px rgba($ink, .45);
+    margin-top: -6rem;               // overlaps the hero
+    border: 6px solid $paper;
+  }
+  @media (max-width: 800px) {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    .home-photo { order: -1; text-align: center; }
+    .home-photo img { margin-top: -4rem; max-width: 260px; }
+  }
+}
+
+.home-cards {
+  max-width: 1100px;
+  margin: 3rem auto 3.5rem;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+}
+.home-card {
+  display: block;
+  background: $paper;
+  border: 1px solid $line;
+  border-left: 4px solid $terracotta;
+  border-radius: 0 10px 10px 0;
+  padding: 1.1rem 1.3rem;
+  color: $ink !important;
+  transition: transform .15s ease, box-shadow .15s ease;
+  .home-cards > p:nth-child(2) > & { border-left-color: $olive; }
+  .home-cards > p:nth-child(3) > & { border-left-color: $terracotta-light; }
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px -14px rgba($ink, .5);
+  }
+  .home-card-title {
+    font-family: $headings-font-family;
+    font-weight: 600;
+    font-size: 1.2rem;
+    display: block;
+    margin-bottom: .2rem;
+    &::after { content: " →"; color: $terracotta; }
+  }
+  .home-card-text { color: $ink-soft; font-size: .95rem; }
+}
+
+// ---------- Publications ----------
+.pub {
+  background: $paper;
+  border: 1px solid $line;
+  border-radius: 12px;
+  padding: 1.1rem 1.4rem .6rem;
+  margin: 1.1rem 0;
+  h4 {
+    font-family: $headings-font-family;
+    font-size: 1.08rem;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 0 0 .6rem;
+    a { font-weight: 600; }
+  }
+  ul { margin-bottom: .6rem; padding-left: 1.1rem; }
+  li { color: $ink-soft; margin-bottom: .25rem; }
+  li p { margin-bottom: .25rem; }
+}
+
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin: 0 0 .8rem;
+  p { display: contents; }
+}
+.btn-pub {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  font-size: .78rem;
+  font-weight: 500;
+  letter-spacing: .02em;
+  padding: .2rem .7rem;
+  border-radius: 999px;
+  border: 1px solid rgba($terracotta, .35);
+  color: $terracotta !important;
+  background: rgba($terracotta, .06);
+  &:hover { background: $terracotta; color: #fff !important; }
+}
+.pub-award {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  font-size: .78rem;
+  font-weight: 500;
+  padding: .2rem .7rem;
+  border-radius: 999px;
+  background: rgba($olive, .14);
+  color: darken($olive, 8%);
+}
+
+// ---------- Footer ----------
+.nav-footer {
+  font-size: .9rem;
+  .nav-link, a { color: #EFE3CF !important; }
+  a:hover { color: $terracotta-light !important; }
+}
+
+.home-photo { position: relative; z-index: 2; }
+
+// ---------- Lists (all pages) ----------
+#quarto-content li::marker { color: $terracotta-light; }
+
+// ---------- CV page ----------
+.cv-downloads {
+  display: grid;
+  gap: .7rem;
+  margin: 1.2rem 0 2rem;
+  p { margin: 0; }
+}
+.cv-download {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  background: $paper;
+  border: 1px solid $line;
+  border-radius: 10px;
+  padding: .8rem 1.1rem;
+  color: $ink !important;
+  text-decoration: none !important;
+  transition: border-color .15s ease, transform .15s ease;
+  i { font-size: 1.4rem; color: $terracotta; }
+  &:hover { border-color: $terracotta; transform: translateX(3px); }
+}
+.cv-preview-wrap {
+  background: $paper;
+  border: 1px solid $line;
+  padding: 8px;
+  border-radius: 12px;
+  margin: 8px 0 18px 0;
+}
+.cv-frame {
+  width: 100%;
+  height: 900px;
+  border: 0;
+  border-radius: 6px;
+  background: #fff;
+}
+
+// ---------- Contacts ----------
+.contact-list ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: .7rem;
+  max-width: 560px;
+}
+.contact-list li {
+  background: $paper;
+  border: 1px solid $line;
+  border-radius: 10px;
+  padding: .75rem 1.1rem;
+  margin: 0;
+  p { margin: 0; }
+  i { color: $terracotta; margin-right: .5rem; font-size: 1.1rem; }
+}
+
+// ---------- In the media ----------
+.list-label {
+  display: inline-block;
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: $olive;
+  margin-top: 1rem;
+}
+.media-list ul {
+  list-style: none;
+  padding: 0;
+  border-top: 1px solid $line;
+}
+.media-list li {
+  padding: .7rem 0;
+  margin: 0;
+  border-bottom: 1px solid $line;
+  p { margin: 0; }
+}
+
+// ---------- Language switcher (EN / NL / IT) ----------
+.navbar .nav-link.lang-link {
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  padding-left: .45rem !important;
+  padding-right: .45rem !important;
+  opacity: .6;
+  border-bottom: 0 !important;
+  &:hover { opacity: 1; }
+  &.lang-current { opacity: 1; color: $terracotta-light !important; }
+}
+
+// Neutral tag on publication cards (Book, Book chapter, R&R, Forthcoming...)
+.pub-tag {
+  display: inline-flex;
+  align-items: center;
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  padding: .2rem .6rem;
+  border-radius: 999px;
+  background: $sand-deep;
+  color: $ink-soft;
+}
+
+// Publication card with a cover image (e.g. books)
+.pub.has-cover {
+  display: flex;
+  gap: 1.4rem;
+  align-items: flex-start;
+  > p:first-child { margin: 0; flex: 0 0 auto; }
+  .pub-body { flex: 1; min-width: 0; }
+  .pub-cover {
+    width: 130px;
+    height: auto;
+    border-radius: 4px !important;
+    box-shadow: 0 10px 22px -12px rgba($ink, .55);
+    transition: transform .15s ease;
+  }
+  a:hover .pub-cover { transform: translateY(-2px); }
+  @media (max-width: 560px) {
+    flex-direction: column;
+    .pub-cover { width: 110px; }
+  }
+}
+
+// Homepage: let the hero photo start right under the navbar (no sand strip)
+main.content:has(> .hero) { margin-top: 0 !important; padding-top: 0 !important; }
+main.content:has(> .hero) > #title-block-header { display: none; }
+#quarto-content:has(.hero) { margin-top: 0 !important; padding-top: 0 !important; }
+
+// Small photo-credits note at the end of a page
+.photo-credits {
+  margin-top: 3rem;
+  padding-top: .8rem;
+  border-top: 1px solid $line;
+  font-size: .78rem;
+  line-height: 1.6;
+  color: $ink-soft;
+  p { margin: 0; }
+}

@@ -1,0 +1,42 @@
+---
+pagetitle: "Welkom!"
+description: "Gaetano Scaduto, universitair docent sociologie aan Tilburg University. Politieke sociologie, sociale psychologie en politieke communicatie."
+open-graph:
+  title: "Gaetano Scaduto"
+twitter-card:
+  title: "Gaetano Scaduto"
+toc: false
+format:
+  html:
+    page-layout: full
+---
+
+::: {.hero style="background-image: url(../backgrounds/background_ag1.jpeg);"}
+::: hero-inner
+<div class="hero-title">Welkom!</div>
+:::
+:::
+
+:::::: home-intro
+::: home-text
+Mijn naam is Gaetano Scaduto, ik ben <span class="age" data-birth="1999-02-25">27</span> jaar oud, ik kom uit Agrigento, Sicilië (zie de achtergrond!), en ik woon momenteel in Tilburg (Nederland).
+
+Ik ben universitair docent (Assistant Professor) bij het Departement Sociologie van de Tilburg School of Social and Behavioral Sciences aan Tilburg University. Ik beschouw mijn onderzoeksinteresses als breed en interdisciplinair, variërend van politieke sociologie tot sociale psychologie en communicatiewetenschappen. In het verleden heb ik aan verschillende onderwerpen gewerkt, zoals [politieke stereotypen](https://www.tandfonline.com/doi/abs/10.1080/13608746.2024.2411539), [de online communicatie van politici](https://journals.sagepub.com/doi/10.1177/19401612251339107?int.sj-full-text.similar-articles.9), [online privacybeschermend gedrag](https://doi.org/10.1177/08944393251341201) en [politieke opiniemakers in Italiaanse talkshows](https://www.rivisteweb.it/doi/10.3270/115244).
+
+Vóór mijn aanstelling in Tilburg was ik postdoctoraal onderzoeker aan de Erasmus School of Social and Behavioral Sciences ([ESSB](https://www.eur.nl/essb)) bij het [Erasmus Institute on Culture and Stratification](https://www.eur.nl/en/essb/research/erasmus-institute-culture-and-stratification/researchers), aan de Erasmus Universiteit Rotterdam. Ik ben gepromoveerd aan de Universiteit van Milaan-Bicocca en ben 18 maanden Visiting Student geweest bij de [onderzoeksgroep M2P](https://www.uantwerpen.be/en/research-groups/m2p/) van het departement Politieke Wetenschappen van de Universiteit Antwerpen.
+
+Op deze website vind je mijn cv, bio, publicaties, onderwijsmateriaal en wat persoonlijk materiaal dat ik besluit te delen :)
+:::
+
+::: home-photo
+![](../images/portrait.jpeg){fig-alt="Gaetano Scaduto"}
+:::
+::::::
+
+::: home-cards
+<a class="home-card" href="publications.qmd"><span class="home-card-title">Lees mijn werk</span><span class="home-card-text">Bekijk publicaties, slides en preprints.</span></a>
+
+<a class="home-card" href="cv.qmd"><span class="home-card-title">Bekijk mijn cv</span><span class="home-card-text">Mijn meest recente academische cv en cv voor het bedrijfsleven.</span></a>
+
+<a class="home-card" href="contacts.qmd"><span class="home-card-title">Contact</span><span class="home-card-text">Neem gerust contact op!</span></a>
+:::

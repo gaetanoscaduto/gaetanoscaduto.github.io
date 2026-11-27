@@ -1,0 +1,55 @@
+---
+title: "Onderwijs"
+---
+
+## Vakken aan Tilburg University (2026–2027)
+
+:::: pub
+#### [Social Movements in Contemporary Societies](https://uvt.osiris-student.nl/#/onderwijscatalogus/extern/cursus/?collegejaar=huidig&taal=en&cursuscode=400944-M-6) (400944-M-6)
+
+::: pub-links
+[<i class="bi bi-mortarboard"></i> Mastervak]{.pub-award} [<i class="bi bi-translate"></i> Engels]{.pub-award} [<i class="bi bi-box-arrow-up-right"></i> Vakpagina](https://uvt.osiris-student.nl/#/onderwijscatalogus/extern/cursus/?collegejaar=huidig&taal=en&cursuscode=400944-M-6){.btn-pub}
+:::
+
+-   Een grondige inleiding in het onderzoek naar sociale bewegingen: hoe sociale bewegingen ontstaan, hoe ze zich organiseren en handelen, en hoe ze in wisselwerking staan met politieke en institutionele contexten.
+-   Behandelt de belangrijkste theoretische benaderingen (resource mobilization, nieuwe sociale bewegingen, politieke opportuniteitsstructuren en de sociaal-constructivistische benadering) en past ze toe op actuele voorbeelden zoals de Arabische Lente, #MeToo, Extinction Rebellion, de klimaatstakingen en Black Lives Matter, inclusief de rol van sociale media bij mobilisatie.
+::::
+
+:::: pub
+#### [Sociological and Historical Perspectives on Identities](https://uvt.osiris-student.nl/#/onderwijscatalogus/extern/cursus/?collegejaar=huidig&taal=en&cursuscode=400151-B-6) (400151-B-6)
+
+::: pub-links
+[<i class="bi bi-mortarboard"></i> Bachelorvak (gevorderd)]{.pub-award} [<i class="bi bi-translate"></i> Engels]{.pub-award} [<i class="bi bi-box-arrow-up-right"></i> Vakpagina](https://uvt.osiris-student.nl/#/onderwijscatalogus/extern/cursus/?collegejaar=huidig&taal=en&cursuscode=400151-B-6){.btn-pub}
+:::
+
+-   Een sociologisch begrip van identiteit: hoe identiteiten sociaal en historisch worden geconstrueerd, en hoe ze verweven zijn met macht.
+-   Behandelt algemene theorieën over identiteit en zoomt vervolgens in op sociaaleconomische status, gender, etniciteit en nationale identiteit, in verband met actuele debatten (polarisatie, "woke", DEI). Studenten leren ook een literatuuroverzicht schrijven.
+::::
+
+## Onderwijsmateriaal
+
+Hier vind je het onderwijsmateriaal dat ik tot nu toe heb gemaakt.
+
+-   Een korte en vlotte cursus [Inleiding tot R](https://github.com/gaetanoscaduto/Laboratorio-R) (in het Italiaans).
+
+<!-- -->
+
+-   In het najaar van 2023 gaf ik twee lessen aan studenten van de bachelor Organisatiewetenschappen aan de Universiteit van Milaan-Bicocca.
+
+    -   Een praktische inleiding tot het statistische programma R voor de analyse van verkiezingsdata.
+
+        -   Het lesmateriaal is [hier](https://github.com/gaetanoscaduto/teaching/tree/main/introduzioneR) beschikbaar.
+
+    -   Een les over de problemen van collectieve besluitvorming: de paradox van Condorcet, strategisch stemgedrag en de stelling van Arrow.
+
+        -   De slides vind je [hier](https://github.com/gaetanoscaduto/teaching/tree/main/CondorcetPP).
+
+-   In het voorjaar van 2023 gaf ik twee lessen aan studenten van de bachelor Organisatiewetenschappen aan de Universiteit van Milaan-Bicocca.
+
+    -   In de ene presenteerde ik het onderzoek naar **politieke polarisatie** en de stand van het onderzoek naar politieke inferenties uit apolitieke signalen.
+
+        -   De slides kun je [hier](../teaching_materials/Polarizzazione.pdf) downloaden.
+
+    -   In de andere gaf ik de studenten een inleiding tot lineaire regressie.
+
+        -   Het materiaal dat ik heb gemaakt (een middellang document dat het onderwerp in het algemeen presenteert) kun je [hier](../teaching_materials/Dispensa_regressione.pdf) downloaden.

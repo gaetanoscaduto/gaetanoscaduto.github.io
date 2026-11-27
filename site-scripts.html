@@ -1,0 +1,28 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  // 1. Language switcher: makes the EN / NL / IT navbar links point to the same page in the other language.
+  var roots = { EN: "/", NL: "/nl/", IT: "/it/" };
+  var path = location.pathname;
+  var file = path.split("/").pop() || "index.html";
+  var current = /^\/nl\//.test(path) ? "NL" : /^\/it\//.test(path) ? "IT" : "EN";
+  document.querySelectorAll(".navbar a.nav-link").forEach(function (a) {
+    var label = a.textContent.trim();
+    if (roots[label]) {
+      a.href = roots[label] + file;
+      a.classList.add("lang-link");
+      a.classList.toggle("lang-current", label === current);
+      a.classList.remove("active");
+    }
+  });
+
+  // 2. Age: <span class="age" data-birth="YYYY-MM-DD">27</span> is replaced by the current age.
+  document.querySelectorAll(".age[data-birth]").forEach(function (el) {
+    var b = el.getAttribute("data-birth").split("-").map(Number);
+    var now = new Date();
+    var age = now.getFullYear() - b[0];
+    if (now.getMonth() + 1 < b[1] || (now.getMonth() + 1 === b[1] && now.getDate() < b[2])) age--;
+    if (age > 0) el.textContent = age;
+  });
+});
+</script>

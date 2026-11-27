@@ -2,33 +2,15 @@
 title: "About me"
 ---
 
-```{=html}
-<style>
-  body {
-  background-image: url("/backgrounds/background_ag1.jpeg");
-  background-attachment: fixed;
-  background-size: cover;
-  background-repeat: no-repeat;
-}
-  
-.text-background {
-    background-color: rgba(256, 256, 256, 0.8); 
-    color: black; /* White text for contrast */
-    padding: 5px 10px; /* Padding around text */
-    display: inline-block; /* Ensures the background only takes up necessary space */
-}
-</style>
-```
+**Last updated: November 2026**
 
-::: text-background
-**Last updated: June 2026**
 # My life so far
 
 ## Sicily
 
 I was born on February 25th, 1999, in Agrigento, a small city in Sicily. The very same night, [Fabio Fazio interviewed Mikhail Gorbachev at the Festival di Sanremo](https://www.youtube.com/watch?v=UZh8m3KygBY).
 
-![The Concordia Temple, the most famous landmark in my hometown (also a UNESCO World Heritage site)](Tempio-della-Concordia-930x620.jpg){fig-align="center" width="323"}
+![The Concordia Temple, the most famous landmark in my hometown (also a UNESCO World Heritage site)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Temple_of_Concordia%2C_Agrigento_BW_2012-10-07_13-09-13.jpg/960px-Temple_of_Concordia%2C_Agrigento_BW_2012-10-07_13-09-13.jpg){fig-align="center" width="323"}
 
 When I was a little boy, I wanted to be a comedian. Since then, I have changed my mind hundreds of times about what I wanted to become as an adult.
 
@@ -36,36 +18,35 @@ I attended the "Empedocle" classical high school in Agrigento, wanting to be a w
 
 ## Northern Italy
 
-At the age of 18, I moved to Turin, where I earned a Bachelor's degree in **Mathematics for Engineering** with final grade of 110/110 at the Polytechnic of Turin.
+At the age of 18, I moved to Turin, where I earned a Bachelor's degree in **Mathematics for Engineering** with a final grade of 110/110 at the Polytechnic of Turin.
 
-![The city of Turin, which adopted me during my university years](e715e7dd9599f54e9c2780ac9a2cf439.jpg){fig-align="center" width="323"}
+![The city of Turin, which adopted me during my university years](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mole_Antonelliana_di_sera.jpg/960px-Mole_Antonelliana_di_sera.jpg){fig-align="center" width="323"}
 
 But then, I grew tired of doing maths for its own sake. I enrolled in a Master's degree in **Political and Public Communication** at the University of Turin, from which I graduated with 110/110 cum laude in 2022.
 
 During the summer of 2022, I worked for a political marketing firm, managing electoral campaigns as a deputy campaign coordinator and junior researcher during the 2022 Italian general elections.
 
-I then enrolled in the PhD program of **Analysis of Social and Economic Processes** (ASEP) at the University of Milan-Bicocca. During my Ph.D. I have also served as a **teaching assistant** for Mathematics and Public Policies in the Bachelor's program in Organization Sciences (UNIMIB).
+I then enrolled in the PhD program of **Analysis of Social and Economic Processes** (ASEP) at the University of Milan-Bicocca. During my PhD, I also served as a **teaching assistant** for Mathematics and Public Policies in the Bachelor's program in Organization Sciences (UNIMIB).
 
 ## Low Countries
 
-Since February 2024, I have been living in Antwerp (Belgium), working with the "[Media, Movement, and Politics (M2P)](https://www.uantwerpen.be/en/research-groups/m2p/)". It started as a research stay, but it ended up becoming my life, and now I'm based in Antwerp until further notice.
+In February 2024, I moved to Antwerp (Belgium) to work with the "[Media, Movement, and Politics (M2P)](https://www.uantwerpen.be/en/research-groups/m2p/)" research group. It started as a research stay, but it ended up becoming my life, and Antwerp was my home until I moved to Tilburg.
 
-![The entrance to the Antwerp train station, one of its most famous landmarks](images/clipboard-3574034271.png){width="323"}
+![The entrance to the Antwerp train station, one of its most famous landmarks](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Antwerpen_Centraal_station_12-07-2010_14-04-17.JPG/960px-Antwerpen_Centraal_station_12-07-2010_14-04-17.JPG){fig-align="center" width="323"}
 
 In October 2025 I started a new adventure at the [Erasmus Institute on Culture and Stratification](https://www.eur.nl/essb/informatie-voor/onderzoekers/erasmus-institute-culture-and-stratification) within Erasmus University Rotterdam (EUR). I worked on a project named "Understanding the different meanings of climate change among the public" under the supervision of Willem de Koster.
 
 
-![The view of Rotterdam from EUR](images/rotterdam.jpeg){width="323"}
+![The view of Rotterdam from EUR](images/rotterdam.jpeg){fig-align="center" width="323"}
 
-From July 2026, I am an Assistant Professor at Tilburg University. My life abruptly changed: I am about to move to the Netherlands and started the next chapter of this story!
+Since July 2026, I have been an Assistant Professor at Tilburg University. My life abruptly changed: I moved to the Netherlands and started the next chapter of this story! Now I live in Tilburg, and every day I learn more about Brabant and Dutch society as a whole.
 
+![Tilburg University campus](https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Tilburg_University.JPG/960px-Tilburg_University.JPG){fig-align="center" width="323"}
 
-In my free time, I still love **writing** and **learning languages**. I am currently <i class="fas fa-download pr-1 fa-fw"></i><a href="deelcertificaat_nederlands.pdf" target="_blank" rel="noopener"> learning Dutch </a>, which helps me a lot given that I live in Flanders and work in the Netherlands.
+In my free time, I still love **writing** and **learning languages**. I am currently [learning Dutch](deelcertificaat_nederlands.pdf), which helps me a lot given that I now live and work in the Netherlands.
 
 I also love **biking** and listening to music of every genre. My all-time favorites? The Cure, Fabrizio De André, and Elio e le Storie Tese. My favorite directors are Paolo Sorrentino and Wes Anderson (but I swear I'm not *that* kind of hipster). My favorite TV show is probably *Scrubs* because it remains the only comedy series I still find amusing more than 20 years after its release. I am a huge fan of stand-up comedy.
-:::
 
-::: text-background
 # My (PhD) Research & Me
 
 ## It all started at the canteen...
@@ -80,7 +61,7 @@ The two universities are pretty far from each other and have different canteens.
 
 ![Unrelated image](images/kdntye08ifo71.png){fig-align="center" width="318"}
 
-I am an omnivore, yet I always kind of suffered from the short list of vegetarian options (and the complete lack of vegan options) that I found at the canteen near the PoliTo. When I started going to UniTo, I noticed that the canteen there ALWAYS had at least one VEGAN option. From Monday to Saturday (it was closed on Sunday) there was always something different, either lentils burgers, tofu, seitan, or something else that was prepared with a certain amount of care.
+I am an omnivore, yet I always kind of suffered from the short list of vegetarian options (and the complete lack of vegan options) that I found at the canteen near the PoliTo. When I started going to UniTo, I noticed that the canteen there ALWAYS had at least one VEGAN option. From Monday to Saturday (it was closed on Sunday) there was always something different, either lentil burgers, tofu, seitan, or something else that was prepared with a certain amount of care.
 
 I started asking myself *why*.
 
@@ -94,7 +75,7 @@ I did not have at the time, and still don't, any data to prove that PoliTo stude
 
 -   If you don't believe me, read my paper titled "[Food for (Political) Thought](https://www.tandfonline.com/doi/full/10.1080/13608746.2024.2411539)".
 
-At the same time, UniTo was, in my mind, a left-wing stronghold. Especially in the social-science-dominated Campus Einaudi (the most beautiful university campus in the world, in case you didn't know it), being a leftie was the assumed condition for everyone, and people who were not lefties were spotted and glanced with adversarial intent by most of their colleagues. Again, I do not have any data to confirm that (although one could look at the University elections and see that, while in PoliTO there were no successful extreme-left university parties, in UniTo there were at least - like - three. When I asked myself why the canteens were so different in terms of their menu, I gave myself the following response: "Probably the lefties in UniTo elected a student representative that wanted to push the availability of vegan options in the canteen, to promote environmentally friendly agenda that winked at their left-wing constituency".
+At the same time, UniTo was, in my mind, a left-wing stronghold. Especially in the social-science-dominated Campus Einaudi (the most beautiful university campus in the world, in case you didn't know it), being a leftie was the assumed condition for everyone, and people who were not lefties were spotted and glanced at with adversarial intent by most of their colleagues. Again, I do not have any data to confirm that (although one could look at the University elections and see that, while in PoliTO there were no successful extreme-left university parties, in UniTo there were at least - like - three). When I asked myself why the canteens were so different in terms of their menu, I gave myself the following response: "Probably the lefties in UniTo elected a student representative that wanted to push the availability of vegan options in the canteen, to promote an environmentally friendly agenda that winked at their left-wing constituency".
 
 At that time, I was preparing my PhD proposal. One day, I went to my mentor and told him something like:
 
@@ -106,7 +87,7 @@ At that time, I was preparing my PhD proposal. One day, I went to my mentor and 
 
 ![Only for (left-wing) Italians](images/photo1665245031%20(2)-01.jpeg){fig-align="center" width="494"}
 
-##Genesis of a PhD Project
+## Genesis of a PhD Project
 
 M readily understood that I was going toward a gigantic stream of literature, that would have consumed my life from then on. But I always loved this stuff, and I was ready to go down the rabbit hole. For a year or so, I read papers on the alignment regarding lifestyle and political preferences. Why do lefties prefer hip-hop, modern art, vegan food, and Birkenstocks, and why do righties prefer classical music, old and sacred art, meat, and white shirts?
 
@@ -114,11 +95,14 @@ After a year or so, I was talking with a PhD colleague of mine, who, incidentall
 
 Now, I do not know if she was fully aware or if she was just assuming, but that completely changed my perspective.
 
-If no student ever pushed for having a more vegan menu at UniTo's canteen, it meant that it was something that came from inside the canteen itself. Maybe some very vegan person worked there completely by chance and pushed for a more vegan-friendly menu. Or maybe, just maybe, **they expected, by virtue of their own stereotypes, that UniTo students would indeed appreciate the Vegan menu more than PoliTo students**, and therefore act accordingly.
+If no student ever pushed for having a more vegan menu at UniTo's canteen, it meant that it was something that came from inside the canteen itself. Maybe some very vegan person worked there completely by chance and pushed for a more vegan-friendly menu. Or maybe, just maybe, **they expected, by virtue of their own stereotypes, that UniTo students would indeed appreciate the vegan menu more than PoliTo students**, and therefore act accordingly.
 
-![A scene from an old Italian movie. The caption says: "Mortadella is communist, salami is socialist, prosciutto is a Christian democrat, \[...\] and ham is a fascist.](images/photo1686763796-04.jpeg){fig-align="center" width="330"}
+![A scene from an old Italian movie. The caption says: "Mortadella is communist, salami is socialist, prosciutto is a Christian democrat, \[...\] and ham is a fascist."](images/photo1686763796-04.jpeg){fig-align="center" width="330"}
 
-What a freaking game changer: the knowledge (or even the presumed knowledge) of the political preferences of the student body were translated into assumed lifestyle preferences, and our reality (more precisely, my lunch) was bent according to this perception.
+What a freaking game changer: the knowledge (or even the presumed knowledge) of the political preferences of the student body was translated into assumed lifestyle preferences, and our reality (more precisely, my lunch) was bent according to this perception.
 
-I thought this was enough to choose to dedicate my entire career to this: shedding light of the political inferences from apolitical cues, the apolitical inferences from political cues, and political stereotypes, and political compasses, and political caricatures, their consequences, causes, related aspects, so on and so forth.
+I thought this was enough to choose to dedicate my entire career to this: shedding light on the political inferences from apolitical cues, the apolitical inferences from political cues, and political stereotypes, and political compasses, and political caricatures, their consequences, causes, related aspects, so on and so forth.
+
+::: photo-credits
+**Photo credits** (via Wikimedia Commons): [Temple of Concordia](https://commons.wikimedia.org/wiki/File:Temple_of_Concordia,_Agrigento_BW_2012-10-07_13-09-13.jpg): Berthold Werner, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); [Turin](https://commons.wikimedia.org/wiki/File:Mole_Antonelliana_di_sera.jpg): Abbrey82, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); [Antwerp Central Station](https://commons.wikimedia.org/wiki/File:Antwerpen_Centraal_station_12-07-2010_14-04-17.JPG): Paul Hermans, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); [Tilburg University](https://commons.wikimedia.org/wiki/File:Tilburg_University.JPG): Ron Maijen, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 :::
