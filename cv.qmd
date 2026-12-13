@@ -7,14 +7,11 @@ resources:
   - europass_cv.pdf
 ---
 
-Here you can find the copies and previews of my CVs
+Here you can find my CV
 
 ::: cv-downloads
 <a class="cv-download" href="academic_cv.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-arrow-down"></i><span>Click here to download my Academic CV</span></a>
 
-<a class="cv-download" href="industry_cv.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-arrow-down"></i><span>Click here to download my Industry CV (last update, spring 2025)</span></a>
-
-<a class="cv-download" href="europass_cv.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-arrow-down"></i><span>Click here to download my CV in Europass format (last update, spring 2025)</span></a>
 :::
 
 <strong>Preview: Academic CV</strong>
