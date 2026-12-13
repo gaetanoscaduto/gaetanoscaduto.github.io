@@ -11,15 +11,17 @@ format:
     page-layout: full
 ---
 
-::: {.hero style="background-image: url(backgrounds/background_ag1.jpeg);"}
-::: hero-inner
-<div class="hero-title">Welcome!</div>
+::::: {.hero style="background-image: url(backgrounds/background_ag1.jpeg);"}
+:::: hero-inner
+::: hero-title
+Welcome!
 :::
-:::
+::::
+:::::
 
-:::::: home-intro
+::::: home-intro
 ::: home-text
-My name is Gaetano Scaduto, I am <span class="age" data-birth="1999-02-25">27</span> years old, I come from Agrigento, Sicily (see background!), and I currently live in Tilburg (the Netherlands).
+My name is Gaetano Scaduto, I am [27]{.age data-birth="1999-02-25"} years old, I come from Agrigento, Sicily (see background!), and I currently live in Tilburg (the Netherlands).
 
 I am an Assistant Professor at the Department of Sociology of the Tilburg School of Social and Behavioral Sciences at Tilburg University. I consider my research interests broad and interdisciplinary, ranging from political sociology to social psychology and communications. In the past, I've worked on several topics, such as [political stereotypes](https://www.tandfonline.com/doi/abs/10.1080/13608746.2024.2411539), [politicians' communication online](https://journals.sagepub.com/doi/10.1177/19401612251339107?int.sj-full-text.similar-articles.9), [privacy protection behavior online](https://doi.org/10.1177/08944393251341201), and [political talk show pundits in Italy](https://www.rivisteweb.it/doi/10.3270/115244).
 
@@ -31,12 +33,12 @@ On this website, you can find my CV, bio, publications, teaching materials, and 
 ::: home-photo
 ![](images/portrait.jpeg){fig-alt="Gaetano Scaduto"}
 :::
-::::::
+:::::
 
 ::: home-cards
-<a class="home-card" href="publications.qmd"><span class="home-card-title">Read my work</span><span class="home-card-text">Browse publications, slides, and preprints.</span></a>
+<a class="home-card" href="publications.qmd">[Read my work]{.home-card-title}[Browse publications, slides, and preprints.]{.home-card-text}</a>
 
-<a class="home-card" href="cv.qmd"><span class="home-card-title">Check my CV</span><span class="home-card-text">Latest academic and industry CVs.</span></a>
+<a class="home-card" href="cv.qmd">[Check my CV]{.home-card-title}[Latest academic and industry CVs.]{.home-card-text}</a>
 
-<a class="home-card" href="contacts.qmd"><span class="home-card-title">Contact</span><span class="home-card-text">Reach out!</span></a>
+<a class="home-card" href="contacts.qmd">[Contact]{.home-card-title}[Reach out!]{.home-card-text}</a>
 :::
